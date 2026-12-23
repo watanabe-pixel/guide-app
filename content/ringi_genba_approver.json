@@ -1,0 +1,1977 @@
+{
+ "id": "ringi_genba_approver",
+ "app": "経費",
+ "title": "経費アプリ 現場経費承認者",
+ "device": "pc",
+ "chapters": [
+  {
+   "id": "ringi_genba_approver-open",
+   "title": "ポータルから承認待ち一覧を開く",
+   "keywords": [
+    "ポータル",
+    "承認",
+    "承認待ち",
+    "一覧",
+    "開く",
+    "PC"
+   ],
+   "intro": "承認はPCの画面で行います。経費・稟議管理を開いて、左のメニューの「承認」から始めます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "統合業務ポータルで「経費・稟議管理」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "経費・稟議管理",
+       "box": {
+        "x": 507.8125,
+        "y": 331.15625,
+        "w": 167.1875,
+        "h": 240.1875,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "24px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "左のメニューの「✅ 承認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認",
+       "box": {
+        "x": 14,
+        "y": 194,
+        "w": 102.5,
+        "h": 37,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(219, 234, 254)",
+         "fontSize": "11px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「承認待ち一覧」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認待ち一覧",
+       "box": {
+        "x": 10,
+        "y": 295,
+        "w": 219,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "center",
+         "background": "rgba(59, 130, 246, 0.063)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "承認待ちの現場経費精算が並んでいます。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-detail",
+   "title": "申請の中身を確かめる",
+   "keywords": [
+    "確認",
+    "中身",
+    "詳細",
+    "明細",
+    "領収書",
+    "開く"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "一覧の「承認待ち」の現場経費精算の右にある「確認」を押して開きましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確認",
+       "box": {
+        "x": 1239.09375,
+        "y": 419,
+        "w": 52.484375,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "明細が日付ごとに並び、その日の勤怠も一緒に出ます。勤怠と合わない日には注意が出ます。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-approve",
+   "title": "承認する",
+   "keywords": [
+    "承認",
+    "OK",
+    "許可",
+    "承認する"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "内容を確かめて、問題がなければ下の「承認する」を押しましょう。コメントは空でもかまいません。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認する",
+       "box": {
+        "x": 1000,
+        "y": 709.296875,
+        "w": 330,
+        "h": 44,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "15px",
+         "fontWeight": "800",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "11px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この申請を承認しますか？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "承認しました。申請者の一覧で「承認済み」になります。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-reject",
+   "title": "差戻しする",
+   "keywords": [
+    "差戻し",
+    "差し戻し",
+    "否認",
+    "却下",
+    "NG",
+    "修正依頼"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "直してほしいところがあるときは差戻しします。コメント欄に「金額を確認してください」と入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "金額を確認してください",
+       "label": "コメント",
+       "box": {
+        "x": 1017,
+        "y": 535.296875,
+        "w": 296,
+        "h": 94,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "10px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「差戻し」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し",
+       "box": {
+        "x": 1000,
+        "y": 657.296875,
+        "w": 161,
+        "h": 44,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "15px",
+         "fontWeight": "800",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "11px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この申請を差戻しますか？"
+        }
+       ]
+      }
+     ],
+     "note": "差戻しのときはコメントが必須です。申請者の画面に理由が出ます。"
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "差戻しました。申請者が直して、もう一度申請します。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-filter",
+   "title": "承認待ち一覧を種類でしぼり込む",
+   "keywords": [
+    "しぼり込み",
+    "絞り込み",
+    "フィルター",
+    "種類",
+    "現場経費のみ",
+    "差戻し済み",
+    "すべて"
+   ],
+   "intro": "一覧の上のボタンで、申請の種類や状態でしぼり込めます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「現場経費のみ」を押すと、現場経費精算だけが出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "現場経費のみ",
+       "box": {
+        "x": 556.609375,
+        "y": 245,
+        "w": 112.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「差戻し済み」を押すと、自分が差戻した申請が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し済み",
+       "box": {
+        "x": 809.640625,
+        "y": 245,
+        "w": 99.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「すべて」を押すと、全部の種類が出る状態に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "すべて",
+       "box": {
+        "x": 276,
+        "y": 245,
+        "w": 71.578125,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "一覧のしぼり込みができました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-search",
+   "title": "承認待ち一覧を検索する",
+   "keywords": [
+    "検索",
+    "探す",
+    "番号",
+    "申請者",
+    "件名",
+    "名前"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "一覧の上の検索の欄に、申請者の名前「仙台」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "仙台",
+       "label": "検索",
+       "box": {
+        "x": 276,
+        "y": 298,
+        "w": 400,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "14px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "番号や件名でも探せます。"
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "仙台 太郎さんの申請だけが出ました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-width",
+   "title": "画面の横幅を変える",
+   "keywords": [
+    "横幅",
+    "横長",
+    "標準",
+    "広く",
+    "見やすく",
+    "画面"
+   ],
+   "intro": "大きいモニターでは「横長」にすると、表を広く表示できます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "左下の「画面の横幅」の「横長」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "横長",
+       "box": {
+        "x": 121.5,
+        "y": 675,
+        "w": 97.5,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(219, 234, 254)",
+         "fontSize": "12px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "画面が横に広がりました。元に戻すときは「標準」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "標準",
+       "box": {
+        "x": 20,
+        "y": 675,
+        "w": 97.5,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(219, 234, 254)",
+         "fontSize": "12px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "画面の横幅を元に戻しました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-back",
+   "title": "申請の画面から一覧に戻る",
+   "keywords": [
+    "一覧に戻る",
+    "戻る",
+    "一覧"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "承認も差戻しもしないで一覧に戻るときは、左上の「← 一覧に戻る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "一覧に戻る",
+       "box": {
+        "x": 276,
+        "y": 32,
+        "w": 80.953125,
+        "h": 19,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "承認待ち一覧に戻りました。申請は承認待ちのままです。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-logout",
+   "title": "ログアウトする",
+   "keywords": [
+    "ログアウト",
+    "終了",
+    "サインアウト"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "左下の「🚪 ログアウト」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログアウト",
+       "box": {
+        "x": 16,
+        "y": 755,
+        "w": 207,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(244, 63, 94)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "ログアウトしました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-unreject",
+   "title": "差戻しを取り消して承認待ちに戻す",
+   "keywords": [
+    "差戻し",
+    "取り消し",
+    "取消",
+    "承認待ちに戻す",
+    "戻す",
+    "間違えた",
+    "元に戻す"
+   ],
+   "intro": "間違えて差戻ししたときは、差戻しを取り消して承認待ちに戻せます。申請者へのメールは送られません。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "一覧の上の「差戻し済み」を押して、差戻しした申請を表示しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し済み",
+       "box": {
+        "x": 809.640625,
+        "y": 245,
+        "w": 99.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "差戻しした現場経費精算の右の「確認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確認",
+       "box": {
+        "x": 1237.765625,
+        "y": 419,
+        "w": 52.484375,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「差戻しを取り消す」の「↩ 承認待ちに戻す」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認待ちに戻す",
+       "box": {
+        "x": 1025,
+        "y": 588.296875,
+        "w": 155.296875,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この差戻しを取り消して、承認待ちに戻しますか？\n(申請者へのメールは送りません)"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "承認待ちに戻しました。あらためて内容を確かめて、承認か差戻しをします。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-route",
+   "title": "1日の行程を見る",
+   "keywords": [
+    "行程",
+    "1日",
+    "移動",
+    "ルート",
+    "区間",
+    "つながり"
+   ],
+   "intro": "「1日の行程」では、通勤費・業務中交通費・出張費・帰省費を日ごとに自宅からつなげて並べて見られます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "右上の「🗺 1日の行程」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1日の行程",
+       "box": {
+        "x": 1228.375,
+        "y": 87,
+        "w": 101.625,
+        "h": 34,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "12px",
+         "textAlign": "center",
+         "background": "rgba(15, 23, 42, 0.25)",
+         "radius": "9px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "12/8 は自宅→A現場→自宅とつながっています。見終わったら「閉じる」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "閉じる",
+       "box": {
+        "x": 329.6875,
+        "y": 303.296875,
+        "w": 66.734375,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "1日の行程を閉じました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-tabs",
+   "title": "種類ごとに明細を見る",
+   "keywords": [
+    "種類",
+    "タブ",
+    "業務中交通費",
+    "雑費",
+    "明細",
+    "切り替え"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "上の種類のボタンを押すと、その種類の明細に切り替わります。「業務中交通費」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "業務中交通費",
+       "box": {
+        "x": 631.328125,
+        "y": 141,
+        "w": 168.65625,
+        "h": 52.296875,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(226, 232, 240)",
+         "fontSize": "12.5px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "業務中交通費は0件でした。「通勤費(車のみ)」を押して戻りましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "通勤費(車のみ)",
+       "box": {
+        "x": 282,
+        "y": 141,
+        "w": 168.65625,
+        "h": 52.296875,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(226, 232, 240)",
+         "fontSize": "12.5px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "種類ごとに明細を確かめられます。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-sort",
+   "title": "明細の並び順を変える",
+   "keywords": [
+    "並び",
+    "並び替え",
+    "日付",
+    "順番",
+    "ソート"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「並び：日付 ⇅」を押すと、日付の並び順(古い順・新しい順)が入れ替わります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "並び：日付",
+       "box": {
+        "x": 1230.140625,
+        "y": 209.296875,
+        "w": 99.859375,
+        "h": 30,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "12.5px",
+         "fontWeight": "700",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "並び順が入れ替わりました。もう一度押すと元に戻ります。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-exclude",
+   "title": "請求外にチェックを付けて承認する",
+   "keywords": [
+    "請求外",
+    "チェック",
+    "客先に請求しない",
+    "請求",
+    "承認"
+   ],
+   "intro": "客先に請求しない明細は「請求外」にチェックを付けます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "1行目(自宅〜A現場)の右の「請求外」にチェックを入れましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "請求外",
+       "box": {
+        "x": 911.984375,
+        "y": 304.296875,
+        "w": 14,
+        "h": 14,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "下の「承認する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認する",
+       "box": {
+        "x": 1000,
+        "y": 709.296875,
+        "w": 330,
+        "h": 44,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "15px",
+         "fontWeight": "800",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "11px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この申請を承認しますか？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "請求外の明細を分けて承認しました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-attendance",
+   "title": "勤怠情報を見ながら直す",
+   "keywords": [
+    "勤怠",
+    "勤怠情報",
+    "出勤",
+    "照らし合わせ",
+    "確認"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "内容を直す画面です。右上の「📅 勤怠情報を表示」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "勤怠情報を表示",
+       "box": {
+        "x": 1030.703125,
+        "y": 28,
+        "w": 158.515625,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(134, 239, 172)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgba(34, 197, 94, 0.12)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "申請者の勤怠(出勤日と時間)が出ました。見終わったら「📅 勤怠情報を閉じる」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "勤怠情報を閉じる",
+       "box": {
+        "x": 1017.4375,
+        "y": 28,
+        "w": 171.78125,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(134, 239, 172)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgba(34, 197, 94, 0.25)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "勤怠情報を閉じました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-fix",
+   "title": "承認者が明細を直してから承認する",
+   "keywords": [
+    "内容を修正",
+    "修正",
+    "直す",
+    "編集",
+    "承認者が直す",
+    "保存して終了"
+   ],
+   "intro": "少しの間違いなら、差戻さずに承認者が直してから承認できます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「✏ 内容を修正」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "内容を修正",
+       "box": {
+        "x": 1169,
+        "y": 657.296875,
+        "w": 161,
+        "h": 44,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "15px",
+         "fontWeight": "800",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "11px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "1行目の「✏編集」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "✏編集",
+       "box": {
+        "x": 946.171875,
+        "y": 593,
+        "w": 64.78125,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(255, 255, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "片道距離を「10」に直して、「✅ 上書き保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "10",
+       "label": "片道距離",
+       "box": {
+        "x": 495.546875,
+        "y": 322,
+        "w": 166.5625,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "上書き保存",
+       "box": {
+        "x": 317,
+        "y": 380,
+        "w": 166.546875,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「✅ 保存して終了」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "保存して終了",
+       "box": {
+        "x": 1162.125,
+        "y": 744.5625,
+        "w": 142.875,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "直した内容で、下の「承認する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認する",
+       "box": {
+        "x": 1000,
+        "y": 566.296875,
+        "w": 330,
+        "h": 44,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "15px",
+         "fontWeight": "800",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "11px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この申請を承認しますか？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "直した内容で承認しました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-move",
+   "title": "明細を別の種類に移す",
+   "keywords": [
+    "移動",
+    "種類",
+    "間違い",
+    "移す",
+    "振り替え"
+   ],
+   "intro": "申請者が種類を間違えて入れた明細は、承認者が正しい種類に移せます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "2行目(A現場〜自宅)の「📋移動」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "📋移動",
+       "box": {
+        "x": 1014.953125,
+        "y": 649,
+        "w": 69.703125,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(248, 250, 252)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "移す先の種類が出ました。「→ 業務中交通費」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "→ 業務中交通費",
+       "box": {
+        "x": 468,
+        "y": 355.5,
+        "w": 430,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "left",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「✅ 保存して終了」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "保存して終了",
+       "box": {
+        "x": 1162.125,
+        "y": 664.5625,
+        "w": 142.875,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "明細を業務中交通費に移しました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-fix-del",
+   "title": "承認者が明細を消す",
+   "keywords": [
+    "削除",
+    "消す",
+    "修正",
+    "承認者が直す"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "2行目の「削除」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "削除",
+       "box": {
+        "x": 1088.65625,
+        "y": 649,
+        "w": 52.484375,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(248, 250, 252)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「✅ 保存して終了」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "保存して終了",
+       "box": {
+        "x": 1162.125,
+        "y": 679.5625,
+        "w": 142.875,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "明細を消して保存しました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-fix-add",
+   "title": "承認者が明細を足す",
+   "keywords": [
+    "追加",
+    "足す",
+    "修正",
+    "承認者が直す"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "下の入力欄に、日付「2026-12-09」、片道距離「12」、出発地「自宅」、到着地「A現場」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "2026-12-09",
+       "label": "日付",
+       "box": {
+        "x": 317,
+        "y": 748,
+        "w": 170.6875,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "12",
+       "label": "片道距離",
+       "box": {
+        "x": 499.6875,
+        "y": 750,
+        "w": 170.6875,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "自宅",
+       "label": "出発地",
+       "box": {
+        "x": 865.078125,
+        "y": 750,
+        "w": 157.6875,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "A現場",
+       "label": "到着地",
+       "box": {
+        "x": 1048.765625,
+        "y": 750,
+        "w": 157.703125,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「追加」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "追加",
+       "box": {
+        "x": 1218.46875,
+        "y": 757,
+        "w": 70.53125,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「✅ 保存して終了」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "保存して終了",
+       "box": {
+        "x": 1162.125,
+        "y": 679.5625,
+        "w": 142.875,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "明細を足して保存しました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-fix-save",
+   "title": "直している途中で一時保存する",
+   "keywords": [
+    "一時保存",
+    "保存",
+    "途中",
+    "あとで"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "1行目の「✏編集」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "✏編集",
+       "box": {
+        "x": 946.171875,
+        "y": 593,
+        "w": 64.78125,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(255, 255, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "片道距離を「10」に直して、「✅ 上書き保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "10",
+       "label": "片道距離",
+       "box": {
+        "x": 495.546875,
+        "y": 322,
+        "w": 166.5625,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "上書き保存",
+       "box": {
+        "x": 317,
+        "y": 380,
+        "w": 166.546875,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "続きはあとでするので「💾 一時保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "一時保存",
+       "box": {
+        "x": 1033.390625,
+        "y": 744.5625,
+        "w": 118.734375,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "直した内容を一時保存しました。"
+   }
+  },
+  {
+   "id": "ringi_genba_approver-fix-cancel",
+   "title": "直すのをやめる",
+   "keywords": [
+    "キャンセル",
+    "やめる",
+    "修正",
+    "直さない"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "直さないで戻るときは「キャンセル」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "キャンセル",
+       "box": {
+        "x": 911.078125,
+        "y": 679.5625,
+        "w": 112.3125,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "編集をやめて、編集を始める前の内容に戻しますか？\n（一時保存した分も元に戻ります）"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "直さずに、確認の画面に戻りました。"
+   }
+  }
+ ]
+}

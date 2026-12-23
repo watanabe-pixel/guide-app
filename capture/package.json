@@ -1,0 +1,12 @@
+{
+  "name": "guide-capture",
+  "private": true,
+  "description": "操作ガイドの撮影(勤怠・経費アプリをダミーデータで動かしてスクショを撮る)",
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "lucide-react": "^0.563.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tailwindcss": "^3.4.19"
+  }
+}

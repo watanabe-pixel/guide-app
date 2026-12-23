@@ -1,0 +1,130 @@
+# 勤怠・経費アプリが更新されたら、操作ガイドの画像を撮り直して PR を作る
+#   起動: kintai-app / ringi-app の main への push(各アプリの notify-guide.yml が知らせる) / 手動(Actions の画面の Run workflow)
+#   main へは直接入れない。PR を たかひろ が見て Merge したときだけ Vercel に反映される
+#   撮影が1章でも止まったら PR は作らず、止まった章を実行結果(Summary)に出して失敗で終わる
+#
+# 事前の設定(guide のリポジトリ)
+#   Settings → Secrets and variables → Actions
+#     Secrets:   APPS_READ_TOKEN  … kintai-app と ringi-app を読めるトークン(Fine-grained / Contents: Read-only)
+#     Variables: KINTAI_REPO      … 例: owner/kintai-app
+#                RINGI_REPO       … 例: owner/ringi-app
+#   Settings → Actions → General → Workflow permissions
+#     「Read and write permissions」と「Allow GitHub Actions to create and approve pull requests」を有効にする
+name: ガイドの撮り直し
+
+on:
+  repository_dispatch:
+    types: [app-updated]
+  workflow_dispatch:
+
+concurrency:
+  group: guide-capture
+  cancel-in-progress: true
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - name: guide を取得
+        uses: actions/checkout@v4
+
+      - name: 勤怠アプリのソースを取得
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.KINTAI_REPO }}
+          token: ${{ secrets.APPS_READ_TOKEN }}
+          path: _apps/kintai-app
+
+      - name: 経費アプリのソースを取得
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ vars.RINGI_REPO }}
+          token: ${{ secrets.APPS_READ_TOKEN }}
+          path: _apps/ringi-app
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: 日本語フォントとブラウザの準備
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          pip install -q playwright pillow
+          python -m playwright install chrome || true
+
+      - name: 各アプリの依存を入れる(アプリと同じ版の React などで組み立てるため)
+        run: |
+          (cd _apps/kintai-app && npm ci --ignore-scripts --no-audit --no-fund)
+          (cd _apps/ringi-app && npm ci --ignore-scripts --no-audit --no-fund)
+          (cd capture && npm install --no-audit --no-fund)
+
+      - name: 撮影(全コース)
+        env:
+          KINTAI_DIR: ${{ github.workspace }}/_apps/kintai-app
+          RINGI_DIR: ${{ github.workspace }}/_apps/ringi-app
+        run: bash capture/run_all.sh
+
+      - name: ガイドの画面で全章を通して確かめる
+        env:
+          GUIDE_LOCAL_PREVIEW: '1'
+          NEXT_TELEMETRY_DISABLED: '1'
+          NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: dummy
+        run: |
+          npm ci --no-audit --no-fund
+          npx next dev -p 3100 > /tmp/next.log 2>&1 &
+          for i in $(seq 1 60); do curl -s -o /dev/null http://127.0.0.1:3100/ && break; sleep 2; done
+          GUIDE_URL=http://127.0.0.1:3100 python capture/verify_playthrough.py
+
+      - name: 変わった章をまとめる
+        id: diff
+        run: |
+          git add -A content
+          CHANGED=$(git diff --cached --name-only -- content | awk -F/ 'NF>=3{print $2" / "$3}' | sort -u)
+          echo "count=$(echo -n "$CHANGED" | grep -c . || true)" >> "$GITHUB_OUTPUT"
+          {
+            echo "body<<EOF_BODY"
+            echo "勤怠・経費アプリの更新に合わせて、操作ガイドの画像を撮り直しました。"
+            echo ""
+            echo "- 勤怠アプリ: \`$(git -C _apps/kintai-app rev-parse --short HEAD)\` $(git -C _apps/kintai-app log -1 --format=%s)"
+            echo "- 経費アプリ: \`$(git -C _apps/ringi-app rev-parse --short HEAD)\` $(git -C _apps/ringi-app log -1 --format=%s)"
+            echo "- 全章の通し確認: OK"
+            echo ""
+            echo "### 画像が変わった章"
+            if [ -n "$CHANGED" ]; then echo "$CHANGED" | sed 's/^/- /'; else echo "(なし)"; fi
+            echo ""
+            echo "「Files changed」で前と後の画像を見比べて、問題がなければ Merge してください。"
+            echo "EOF_BODY"
+          } >> "$GITHUB_OUTPUT"
+          git reset -q
+
+      - name: PR を作る(変わった章があるときだけ)
+        if: steps.diff.outputs.count != '0'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: guide/auto-capture
+          delete-branch: true
+          add-paths: content
+          commit-message: 操作ガイドの画像を撮り直し
+          title: 操作ガイドの画像を撮り直し
+          body: ${{ steps.diff.outputs.body }}
+
+      - name: 止まったときの結果
+        if: failure()
+        run: |
+          {
+            echo "## 撮り直しが止まりました(PR は作っていません)"
+            echo '```'
+            cat capture/out_guide/_failures.txt 2>/dev/null || echo "(撮影より前の段階で止まりました。下のログを見てください)"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"

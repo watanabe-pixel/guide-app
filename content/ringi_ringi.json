@@ -1,0 +1,7806 @@
+{
+ "id": "ringi_ringi",
+ "app": "経費",
+ "title": "経費アプリ 内勤 稟議",
+ "device": "mobile",
+ "chapters": [
+  {
+   "id": "rg-open",
+   "title": "ポータルから稟議を開く",
+   "keywords": [
+    "ポータル",
+    "稟議",
+    "開く",
+    "経費・稟議管理"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "統合業務ポータルで「経費・稟議管理」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "経費・稟議管理",
+       "box": {
+        "x": 203,
+        "y": 237.8125,
+        "w": 167,
+        "h": 240.1875,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "24px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "稟議の一覧が開きました。自分が申請した稟議がここに並びます。"
+   }
+  },
+  {
+   "id": "rg-type",
+   "title": "稟議の種別を選ぶ(1 種別)",
+   "keywords": [
+    "種別",
+    "新規",
+    "稟議",
+    "出張",
+    "接待",
+    "社宅",
+    "慶弔",
+    "始める"
+   ],
+   "intro": "稟議は「種別 → 基本 → 書類 → 内容 → 確認」の5つの段で入力します。この章からは出張の稟議を例に進めます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「＋ 新規稟議申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "新規稟議申請",
+       "box": {
+        "x": 257.34375,
+        "y": 74,
+        "w": 120.65625,
+        "h": 37,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "稟議の種別を選びます。「出張」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "出張",
+       "box": {
+        "x": 199,
+        "y": 218,
+        "w": 162,
+        "h": 68,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "「2 基本」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-base",
+   "title": "拠点・部署・承認者を選ぶ(2 基本)",
+   "keywords": [
+    "拠点",
+    "部署",
+    "承認者",
+    "期",
+    "基本"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "どの拠点の経費か「コアマネジメント」、所属部署「総務部」、承認者「五橋 誠」を選びましょう。計上する期は「当期」のままです。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "コアマネジメント",
+       "label": "拠点",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "コアマネジメント",
+          "label": "コアマネジメント"
+         },
+         {
+          "value": "コンストラクション東北",
+          "label": "コンストラクション東北"
+         },
+         {
+          "value": "コンストラクション北海道",
+          "label": "コンストラクション北海道"
+         },
+         {
+          "value": "クリエイト",
+          "label": "クリエイト"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "総務部",
+       "label": "部署",
+       "box": {
+        "x": 199,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "営業部",
+          "label": "営業部"
+         },
+         {
+          "value": "採用マネジメント部",
+          "label": "採用マネジメント部"
+         },
+         {
+          "value": "労務マネジメント部",
+          "label": "労務マネジメント部"
+         },
+         {
+          "value": "総務部",
+          "label": "総務部"
+         },
+         {
+          "value": "法務/システム管理部",
+          "label": "法務/システム管理部"
+         },
+         {
+          "value": "広報企画部",
+          "label": "広報企画部"
+         },
+         {
+          "value": "総合制作部",
+          "label": "総合制作部"
+         },
+         {
+          "value": "WEB制作部",
+          "label": "WEB制作部"
+         },
+         {
+          "value": "映像制作部",
+          "label": "映像制作部"
+         },
+         {
+          "value": "デザイン制作部",
+          "label": "デザイン制作部"
+         },
+         {
+          "value": "その他",
+          "label": "その他"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "五橋 誠",
+       "label": "承認者",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "p-nk1",
+          "label": "五橋 誠"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "「3 書類」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-docs",
+   "title": "見積書などの書類の有無を選ぶ(3 書類)",
+   "keywords": [
+    "書類",
+    "見積書",
+    "添付",
+    "その他書類",
+    "あり",
+    "なし"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "見積書などの書類があるかを選びます。今回は無いので「なし」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "なし",
+       "box": {
+        "x": 198,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "書類があるときは「あり」を押して、書類を撮るか選びます。"
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-fields",
+   "title": "稟議の内容を入力する(4 内容)",
+   "keywords": [
+    "内容",
+    "件名",
+    "予算",
+    "支払方法",
+    "出張先",
+    "出発日",
+    "帰着日",
+    "立替"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "件名に「東京出張(取引先との打合せ)」、想定予算額に「45000」を入れ、支払方法で「立替」を選びましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "東京出張(取引先との打合せ)",
+       "label": "件名",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "45000",
+       "label": "想定予算額",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "立替",
+       "label": "支払方法",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "立替を選ぶと「清算者」の欄が出ます。清算者に自分の名前「長町 一郎」、出張先に「東京都港区」、出発日「2026-12-17」、帰着日「2026-12-18」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "長町 一郎",
+       "label": "清算者",
+       "box": {
+        "x": 29,
+        "y": 409,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "東京都港区",
+       "label": "出張先",
+       "box": {
+        "x": 29,
+        "y": 485,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-17",
+       "label": "出発日",
+       "box": {
+        "x": 29,
+        "y": 561,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-18",
+       "label": "帰着日",
+       "box": {
+        "x": 199,
+        "y": 561,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "「5 確認」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-submit",
+   "title": "内容を確かめて申請する(5 確認)",
+   "keywords": [
+    "確認",
+    "申請",
+    "提出",
+    "下書き",
+    "承認"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "入力した内容が一覧で出ています。確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ],
+     "note": "あとで出す場合は「下書き保存」を押すと、一覧に下書きとして残ります。"
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "申請できました。承認者(五橋 誠)が承認すると、稟議が通ります。"
+   }
+  },
+  {
+   "id": "rg-reject",
+   "title": "差戻しされた稟議を直して出し直す",
+   "keywords": [
+    "差戻し",
+    "差し戻し",
+    "再申請",
+    "出し直し",
+    "修正",
+    "否認"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧に「差戻し」の稟議があります。番号「S26Cm-001」を押して開きましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "S26Cm-001",
+       "box": {
+        "x": 29,
+        "y": 322.5,
+        "w": 75.859375,
+        "h": 16,
+        "tag": "span",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 64, 175)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "下のほうに差戻しの理由(金額を確認してください)が出ています。「✏️ 再編集して再申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "再編集して再申請する",
+       "box": {
+        "x": 108.890625,
+        "y": 779.796875,
+        "w": 172.21875,
+        "h": 37,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "想定予算額を「40000」に直しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "40000",
+       "label": "想定予算額",
+       "box": {
+        "x": 27,
+        "y": 398.796875,
+        "w": 336,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「再申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "再申請する",
+       "box": {
+        "x": 269.796875,
+        "y": 778.359375,
+        "w": 93.203125,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この内容で再申請しますか？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "05.webp",
+    "width": 390,
+    "height": 844,
+    "say": "直した内容で出し直しました。もう一度、承認者の承認を待ちます。"
+   }
+  },
+  {
+   "id": "rg-report",
+   "title": "承認された稟議の報告を出す",
+   "keywords": [
+    "報告",
+    "報告書",
+    "精算",
+    "実績",
+    "出張報告",
+    "報告申請"
+   ],
+   "intro": "稟議が承認されたら、使い終わったあとに「報告書」で実際にかかった金額を出します(出張なら帰ってきてから)。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧の「承認済み」の稟議「S26Cm-001」を押して開きましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "S26Cm-001",
+       "box": {
+        "x": 30,
+        "y": 323.5,
+        "w": 75.859375,
+        "h": 16,
+        "tag": "span",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 64, 175)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一番下の「📝 報告書を作成する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "報告書を作成する",
+       "box": {
+        "x": 120.9375,
+        "y": 780,
+        "w": 148.109375,
+        "h": 37,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "支払方法で「立替」を選び、出発日「2026-12-17」、帰着日「2026-12-18」を入力しましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "立替",
+       "label": "支払方法",
+       "box": {
+        "x": 27,
+        "y": 399,
+        "w": 336,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(156, 163, 175)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-17",
+       "label": "出発日",
+       "box": {
+        "x": 27,
+        "y": 482,
+        "w": 336,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-18",
+       "label": "帰着日",
+       "box": {
+        "x": 27,
+        "y": 567,
+        "w": 336,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "立替を選ぶと「立替者名」の欄が出ます。自分の名前「長町 一郎」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "長町 一郎",
+       "label": "立替者名",
+       "box": {
+        "x": 27,
+        "y": 482,
+        "w": 336,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "交通費明細の1行目に、日付「2026-12-17」、種別「新幹線」、出発「仙台」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "2026-12-17",
+       "label": "交通費の日付",
+       "box": {
+        "x": 37,
+        "y": 783,
+        "w": 130,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "新幹線",
+       "label": "種別",
+       "box": {
+        "x": 187,
+        "y": 784,
+        "w": 80,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "新幹線",
+          "label": "新幹線"
+         },
+         {
+          "value": "電車",
+          "label": "電車"
+         },
+         {
+          "value": "飛行機",
+          "label": "飛行機"
+         },
+         {
+          "value": "タクシー",
+          "label": "タクシー"
+         },
+         {
+          "value": "高速",
+          "label": "高速"
+         },
+         {
+          "value": "レンタカー",
+          "label": "レンタカー"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "仙台",
+       "label": "出発",
+       "box": {
+        "x": 287,
+        "y": 784,
+        "w": 69.984375,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "表は横に長いので、実際の画面では横にずらしながら入力します。"
+    },
+    {
+     "image": "06.webp",
+     "width": 390,
+     "height": 844,
+     "say": "続けて、到着「東京」、金額「11410」を入力し、領収書は「なし」を選びましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "東京",
+       "label": "到着",
+       "box": {
+        "x": 117,
+        "y": 399,
+        "w": 70,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "11410",
+       "label": "交通費の金額",
+       "box": {
+        "x": 207,
+        "y": 399,
+        "w": 80,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "なし",
+       "label": "交通費の領収書",
+       "box": {
+        "x": 307,
+        "y": 399,
+        "w": 70,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "あり",
+          "label": "あり"
+         },
+         {
+          "value": "なし",
+          "label": "なし"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "領収書があるときは「あり」を選んで、領収書を撮ります。"
+    },
+    {
+     "image": "07.webp",
+     "width": 390,
+     "height": 844,
+     "say": "宿泊費明細の1行目に、日付「2026-12-17」、宿泊先「サンプルホテル東京」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "2026-12-17",
+       "label": "宿泊の日付",
+       "box": {
+        "x": 37,
+        "y": 603,
+        "w": 147.75,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "サンプルホテル東京",
+       "label": "宿泊先",
+       "box": {
+        "x": 204.75,
+        "y": 604,
+        "w": 192.5,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "08.webp",
+     "width": 390,
+     "height": 844,
+     "say": "続けて、金額「9800」を入力し、領収書は「なし」を選びましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "9800",
+       "label": "宿泊費の金額",
+       "box": {
+        "x": 184.25,
+        "y": 399,
+        "w": 91.828125,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "なし",
+       "label": "宿泊費の領収書",
+       "box": {
+        "x": 296.078125,
+        "y": 399,
+        "w": 80.65625,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "あり",
+          "label": "あり"
+         },
+         {
+          "value": "なし",
+          "label": "なし"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "09.webp",
+     "width": 390,
+     "height": 844,
+     "say": "その他書類で「なし」を選び、その下の「お金の支払いまたは入金を伴うファイル」も「なし」を押しましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "なし",
+       "label": "その他書類",
+       "box": {
+        "x": 27,
+        "y": -1077.4375,
+        "w": 336,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "あり",
+          "label": "あり"
+         },
+         {
+          "value": "なし",
+          "label": "なし"
+         }
+        ],
+        "style": {
+         "color": "rgb(156, 163, 175)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "なし",
+       "box": {
+        "x": 128.015625,
+        "y": 663.140625,
+        "w": 72.015625,
+        "h": 37,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(191, 219, 254)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "10.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「報告を申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "報告を申請する",
+       "box": {
+        "x": 245.3125,
+        "y": 778.140625,
+        "w": 117.6875,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "11.webp",
+    "width": 390,
+    "height": 844,
+    "say": "報告を申請しました。承認者が報告を承認すると、この稟議は完了です。"
+   }
+  },
+  {
+   "id": "rg-t-r",
+   "title": "現場・販管の稟議を出す",
+   "keywords": [
+    "現場",
+    "販管",
+    "備品",
+    "購入",
+    "工事",
+    "稟議",
+    "種別",
+    "現場・販管"
+   ],
+   "intro": "種別「現場・販管」の稟議です。1〜3の段(種別・基本・書類)は出張と同じように進めて、4 内容の段で入れる項目が変わります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "件名「現場用の安全帯の購入」、想定予算額「60000」、支払方法「振込」、経費種別「現場」、内勤・外勤「外勤」、利用日「2026-12-15」、支払先「サンプル安全用品」、申請内容「A現場の作業員用に安全帯を5本購入」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "現場用の安全帯の購入",
+       "label": "件名",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "60000",
+       "label": "想定予算額",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "振込",
+       "label": "支払方法",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "現場",
+       "label": "経費種別",
+       "box": {
+        "x": 29,
+        "y": 409,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "現場",
+          "label": "現場"
+         },
+         {
+          "value": "販管",
+          "label": "販管"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "外勤",
+       "label": "内勤・外勤",
+       "box": {
+        "x": 199,
+        "y": 409,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "内勤",
+          "label": "内勤"
+         },
+         {
+          "value": "外勤",
+          "label": "外勤"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-15",
+       "label": "利用日",
+       "box": {
+        "x": 29,
+        "y": 485,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "サンプル安全用品",
+       "label": "支払先",
+       "box": {
+        "x": 29,
+        "y": 563,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "A現場の作業員用に安全帯を5本購入",
+       "label": "申請内容",
+       "box": {
+        "x": 29,
+        "y": 639,
+        "w": 332,
+        "h": 94,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容を確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "現場・販管の稟議を申請できました。"
+   }
+  },
+  {
+   "id": "rg-t-sk",
+   "title": "接待・懇親会の稟議を出す",
+   "keywords": [
+    "接待",
+    "懇親会",
+    "飲み会",
+    "会食",
+    "参加人数",
+    "稟議",
+    "種別",
+    "接待・懇親会"
+   ],
+   "intro": "種別「接待・懇親会」の稟議です。1〜3の段(種別・基本・書類)は出張と同じように進めて、4 内容の段で入れる項目が変わります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "件名「B社との懇親会」、想定予算額「30000」、支払方法「振込」、開催日「2026-12-18」、参加人数「6」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "B社との懇親会",
+       "label": "件名",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "30000",
+       "label": "想定予算額",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "振込",
+       "label": "支払方法",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-18",
+       "label": "開催日",
+       "box": {
+        "x": 29,
+        "y": 409,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "6",
+       "label": "参加人数",
+       "box": {
+        "x": 199,
+        "y": 409,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容を確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "接待・懇親会の稟議を申請できました。"
+   }
+  },
+  {
+   "id": "rg-t-sy",
+   "title": "社宅の稟議を出す",
+   "keywords": [
+    "社宅",
+    "住宅",
+    "入居",
+    "家賃",
+    "契約",
+    "寮",
+    "稟議",
+    "種別",
+    "社宅"
+   ],
+   "intro": "種別「社宅」の稟議です。1〜3の段(種別・基本・書類)は出張と同じように進めて、4 内容の段で入れる項目が変わります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "対象社員名「仙台 太郎」、内勤・外勤「外勤」、建物名「サンプルハイツ101」、契約日「2026-12-20」、入居予定日「2027-01-05」、初期費用「150000」、月額費用「60000」、支払方法「振込」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "仙台 太郎",
+       "label": "対象社員名",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "外勤",
+       "label": "内勤・外勤",
+       "box": {
+        "x": 199,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "内勤",
+          "label": "内勤"
+         },
+         {
+          "value": "外勤",
+          "label": "外勤"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "サンプルハイツ101",
+       "label": "建物名",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-20",
+       "label": "契約日",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2027-01-05",
+       "label": "入居予定日",
+       "box": {
+        "x": 29,
+        "y": 411,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "150000",
+       "label": "初期費用",
+       "box": {
+        "x": 29,
+        "y": 489,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "60000",
+       "label": "月額費用",
+       "box": {
+        "x": 199,
+        "y": 489,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "振込",
+       "label": "支払方法",
+       "box": {
+        "x": 199,
+        "y": 565,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容を確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "社宅の稟議を申請できました。"
+   }
+  },
+  {
+   "id": "rg-t-h",
+   "title": "褒賞金・特賞の稟議を出す",
+   "keywords": [
+    "褒賞金",
+    "報奨金",
+    "特賞",
+    "特別賞与",
+    "表彰",
+    "稟議",
+    "種別",
+    "褒賞金・特賞"
+   ],
+   "intro": "種別「褒賞金・特賞」の稟議です。1〜3の段(種別・基本・書類)は出張と同じように進めて、4 内容の段で入れる項目が変わります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "経費種別「報奨金」、内勤・外勤「外勤」、対象者氏名「仙台 太郎」、支給日「2026-12-25」、金額「10000」、支払方法「振込」、内容「無事故1年の表彰」を入力しましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "報奨金",
+       "label": "経費種別",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "報奨金",
+          "label": "報奨金"
+         },
+         {
+          "value": "特別賞与",
+          "label": "特別賞与"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "外勤",
+       "label": "内勤・外勤",
+       "box": {
+        "x": 199,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "内勤",
+          "label": "内勤"
+         },
+         {
+          "value": "外勤",
+          "label": "外勤"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "仙台 太郎",
+       "label": "対象者氏名",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-25",
+       "label": "支給日",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "10000",
+       "label": "金額",
+       "box": {
+        "x": 29,
+        "y": 411,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "振込",
+       "label": "支払方法",
+       "box": {
+        "x": 199,
+        "y": 411,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "無事故1年の表彰",
+       "label": "内容",
+       "box": {
+        "x": 29,
+        "y": 487,
+        "w": 332,
+        "h": 94,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容を確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "褒賞金・特賞の稟議を申請できました。"
+   }
+  },
+  {
+   "id": "rg-t-c",
+   "title": "慶弔の稟議を出す",
+   "keywords": [
+    "慶弔",
+    "香典",
+    "お祝い",
+    "結婚",
+    "弔慰",
+    "稟議",
+    "種別",
+    "慶弔"
+   ],
+   "intro": "種別「慶弔」の稟議です。1〜3の段(種別・基本・書類)は出張と同じように進めて、4 内容の段で入れる項目が変わります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "対象者氏名「仙台 太郎」、内勤・外勤「外勤」、金額「10000」、支払方法「振込」、使用日「2026-12-12」、内容「結婚祝い」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "仙台 太郎",
+       "label": "対象者氏名",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "外勤",
+       "label": "内勤・外勤",
+       "box": {
+        "x": 199,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "内勤",
+          "label": "内勤"
+         },
+         {
+          "value": "外勤",
+          "label": "外勤"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "10000",
+       "label": "金額",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "振込",
+       "label": "支払方法",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2026-12-12",
+       "label": "使用日",
+       "box": {
+        "x": 29,
+        "y": 409,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "結婚祝い",
+       "label": "内容",
+       "box": {
+        "x": 29,
+        "y": 487,
+        "w": 332,
+        "h": 94,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容を確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "慶弔の稟議を申請できました。"
+   }
+  },
+  {
+   "id": "rg-t-b",
+   "title": "媒体の稟議を出す",
+   "keywords": [
+    "媒体",
+    "求人",
+    "広告",
+    "掲載",
+    "募集",
+    "稟議",
+    "種別",
+    "媒体"
+   ],
+   "intro": "種別「媒体」の稟議です。1〜3の段(種別・基本・書類)は出張と同じように進めて、4 内容の段で入れる項目が変わります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "件名「求人広告の掲載」、媒体名「サンプル求人ナビ」、掲載拠点「仙台」、予算総額「80000」、支払方法「振込」、掲載開始日「2027-01-04」、掲載終了日「2027-01-31」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "求人広告の掲載",
+       "label": "件名",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "サンプル求人ナビ",
+       "label": "媒体名",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "仙台",
+       "label": "掲載拠点",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "80000",
+       "label": "予算総額",
+       "box": {
+        "x": 29,
+        "y": 409,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "振込",
+       "label": "支払方法",
+       "box": {
+        "x": 199,
+        "y": 409,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "立替",
+          "label": "立替"
+         },
+         {
+          "value": "振込",
+          "label": "振込"
+         },
+         {
+          "value": "口座振替",
+          "label": "口座振替"
+         },
+         {
+          "value": "法人カード",
+          "label": "法人カード"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2027-01-04",
+       "label": "掲載開始日",
+       "box": {
+        "x": 29,
+        "y": 485,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2027-01-31",
+       "label": "掲載終了日",
+       "box": {
+        "x": 199,
+        "y": 485,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容を確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "媒体の稟議を申請できました。"
+   }
+  },
+  {
+   "id": "rg-t-t",
+   "title": "退職金の稟議を出す",
+   "keywords": [
+    "退職金",
+    "退職",
+    "支払",
+    "稟議",
+    "種別",
+    "退職金"
+   ],
+   "intro": "種別「退職金」の稟議です。1〜3の段(種別・基本・書類)は出張と同じように進めて、4 内容の段で入れる項目が変わります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "件名「退職金の支払い」、予算総額「500000」、内勤・外勤「外勤」、支払予定日「2027-01-25」、支払社員「泉 三郎」、申請内容「12月末退職分」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "退職金の支払い",
+       "label": "件名",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "500000",
+       "label": "予算総額",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "外勤",
+       "label": "内勤・外勤",
+       "box": {
+        "x": 29,
+        "y": 409,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "内勤",
+          "label": "内勤"
+         },
+         {
+          "value": "外勤",
+          "label": "外勤"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "2027-01-25",
+       "label": "支払予定日",
+       "box": {
+        "x": 199,
+        "y": 409,
+        "w": 162,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "泉 三郎",
+       "label": "支払社員",
+       "box": {
+        "x": 29,
+        "y": 487,
+        "w": 332,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "12月末退職分",
+       "label": "申請内容",
+       "box": {
+        "x": 29,
+        "y": 563,
+        "w": 332,
+        "h": 94,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容を確かめて「申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請する",
+       "box": {
+        "x": 261.328125,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "退職金の稟議を申請できました。"
+   }
+  },
+  {
+   "id": "rg-filter",
+   "title": "一覧を状態でしぼり込む",
+   "keywords": [
+    "しぼり込み",
+    "絞り込み",
+    "フィルター",
+    "下書き",
+    "承認待ち",
+    "承認済み",
+    "差戻し",
+    "報告",
+    "すべて"
+   ],
+   "intro": "一覧の上のボタンで、稟議と報告の状態ごとにしぼり込めます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「下書き」を押すと、まだ申請していない稟議が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "下書き",
+       "box": {
+        "x": 91.578125,
+        "y": 167,
+        "w": 73.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「承認待ち」を押すと、承認を待っている稟議が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認待ち",
+       "box": {
+        "x": 172.59375,
+        "y": 167,
+        "w": 86.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「承認済み」を押すと、承認された(報告がまだの)稟議が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認済み",
+       "box": {
+        "x": 266.609375,
+        "y": 167,
+        "w": 86.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「差戻し」を押すと、差戻しされた稟議が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し",
+       "box": {
+        "x": 12,
+        "y": 208,
+        "w": 73.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「報告承認待ち」を押すと、報告を出して承認を待っている稟議が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "報告承認待ち",
+       "box": {
+        "x": 93.015625,
+        "y": 208,
+        "w": 112.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "06.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「報告差戻し」を押すと、報告を差戻された稟議が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "報告差戻し",
+       "box": {
+        "x": 213.03125,
+        "y": 208,
+        "w": 99.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "07.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「報告承認済み」を押すと、報告まで終わった稟議が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "報告承認済み",
+       "box": {
+        "x": 12,
+        "y": 249,
+        "w": 112.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "08.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「すべて」を押すと、全部出る状態に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "すべて",
+       "box": {
+        "x": 12,
+        "y": 167,
+        "w": 71.578125,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "09.webp",
+    "width": 390,
+    "height": 844,
+    "say": "一覧のしぼり込みができました。"
+   }
+  },
+  {
+   "id": "rg-more",
+   "title": "1年より前の稟議を見る",
+   "keywords": [
+    "もっと前",
+    "過去",
+    "昔",
+    "去年",
+    "1年",
+    "履歴"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧には直近1年の稟議が出ます。もっと前を見るときは「🔄 もっと前のデータを見る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "もっと前のデータを見る",
+       "box": {
+        "x": 12,
+        "y": 451.59375,
+        "w": 366,
+        "h": 64,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "28px",
+         "textAlign": "center",
+         "background": "rgba(59, 130, 246, 0.082)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "1年分さかのぼって一覧に出るようになりました。"
+   }
+  },
+  {
+   "id": "rg-period",
+   "title": "計上する期を変える",
+   "keywords": [
+    "期",
+    "計上",
+    "前期",
+    "次期",
+    "当期",
+    "決算"
+   ],
+   "intro": "稟議は、ふつうは今の期(当期)で計上します。前の期や次の期の分を出すときだけ変えます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「計上する期」を「前期」に変えましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "前期 (12期 / 25)",
+       "label": "計上する期",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "13",
+          "label": "当期 (13期 / 26)"
+         },
+         {
+          "value": "12",
+          "label": "前期 (12期 / 25)"
+         },
+         {
+          "value": "14",
+          "label": "次期 (14期 / 27)"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "拠点「コアマネジメント」、部署「総務部」、承認者「五橋 誠」を選んで、「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "コアマネジメント",
+       "box": {
+        "x": 29,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "コアマネジメント",
+          "label": "コアマネジメント"
+         },
+         {
+          "value": "コンストラクション東北",
+          "label": "コンストラクション東北"
+         },
+         {
+          "value": "コンストラクション北海道",
+          "label": "コンストラクション北海道"
+         },
+         {
+          "value": "クリエイト",
+          "label": "クリエイト"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "総務部",
+       "box": {
+        "x": 199,
+        "y": 257,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "営業部",
+          "label": "営業部"
+         },
+         {
+          "value": "採用マネジメント部",
+          "label": "採用マネジメント部"
+         },
+         {
+          "value": "労務マネジメント部",
+          "label": "労務マネジメント部"
+         },
+         {
+          "value": "総務部",
+          "label": "総務部"
+         },
+         {
+          "value": "法務/システム管理部",
+          "label": "法務/システム管理部"
+         },
+         {
+          "value": "広報企画部",
+          "label": "広報企画部"
+         },
+         {
+          "value": "総合制作部",
+          "label": "総合制作部"
+         },
+         {
+          "value": "WEB制作部",
+          "label": "WEB制作部"
+         },
+         {
+          "value": "映像制作部",
+          "label": "映像制作部"
+         },
+         {
+          "value": "デザイン制作部",
+          "label": "デザイン制作部"
+         },
+         {
+          "value": "その他",
+          "label": "その他"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "五橋 誠",
+       "box": {
+        "x": 199,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "p-nk1",
+          "label": "五橋 誠"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "前期で計上する稟議として進みました。"
+   }
+  },
+  {
+   "id": "rg-docs-cam",
+   "title": "見積書を撮って付ける(3 書類)",
+   "keywords": [
+    "書類",
+    "見積書",
+    "撮る",
+    "写真",
+    "添付",
+    "あり",
+    "業者見積書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "見積書があるので「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「業者見積書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "業者見積書",
+       "box": {
+        "x": 181.03125,
+        "y": 310,
+        "w": 82.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "契約書・請求書・注文書なども、同じように種類を選んでから撮ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この業者見積書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "取引先・金額・日付が読み取られました。読み取った金額(¥45,000)を想定予算額に入れるか聞かれています。「入れる」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れる",
+       "box": {
+        "x": 42,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgba(251, 191, 36, 0.07)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "見積書を付けて「4 内容」の段に進みました。想定予算額に¥45,000が入っています。"
+   }
+  },
+  {
+   "id": "rg-docs-file",
+   "title": "PDFの請求書を選んで付ける(3 書類)",
+   "keywords": [
+    "書類",
+    "請求書",
+    "PDF",
+    "ファイル",
+    "選ぶ",
+    "添付",
+    "業者請求書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「業者請求書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "業者請求書",
+       "box": {
+        "x": 269.046875,
+        "y": 310,
+        "w": 82.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "メールで届いたPDFなどを使うときは「📁 PDF・写真から選ぶ」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "PDF・写真から選ぶ",
+       "box": {
+        "x": 199,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "700",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この業者請求書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、選んだことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った内容が違っていたときは「✏ 直す」で直せます。今回はこのまま「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "請求書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-fix",
+   "title": "確認の段から入力を直す(直す)",
+   "keywords": [
+    "直す",
+    "修正",
+    "確認",
+    "戻る",
+    "間違い"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「内容」の欄の右の「直す」を押すと、その段に戻って直せます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "直す",
+       "box": {
+        "x": 314.984375,
+        "y": 608,
+        "w": 33.015625,
+        "h": 23,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "12.5px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「4 内容」の段に戻りました。想定予算額を「40000」に直しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "40000",
+       "label": "想定予算額",
+       "box": {
+        "x": 29,
+        "y": 333,
+        "w": 162,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「次へ →」を押して、確認の段に進みましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "直した内容で確認の段に戻りました。"
+   }
+  },
+  {
+   "id": "rg-steps",
+   "title": "段を行き来する(1〜5・← 戻る)",
+   "keywords": [
+    "戻る",
+    "段",
+    "ステップ",
+    "行き来",
+    "前の段"
+   ],
+   "intro": "上の「1 種別」〜「5 確認」のうち、もう通った段を押すとその段に戻れます。下の「← 戻る」で1つ前の段に戻れます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "上の「3 書類」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "3 書類",
+       "box": {
+        "x": 160,
+        "y": 157,
+        "w": 70,
+        "h": 24,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(191, 219, 254)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「3 書類」の段に戻りました。下の「← 戻る」を押すと、1つ前の「2 基本」に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "← 戻る",
+       "box": {
+        "x": 12,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "上の「1 種別」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1 種別",
+       "box": {
+        "x": 12,
+        "y": 157,
+        "w": 70,
+        "h": 24,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(191, 219, 254)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "種別を変えると、入力した内容は消えます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「1 種別」の段に戻りました。種別は変えないので「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "05.webp",
+    "width": 390,
+    "height": 844,
+    "say": "段を行き来できました。「次へ →」で進めば、入力した内容はそのまま残っています。"
+   }
+  },
+  {
+   "id": "rg-draft",
+   "title": "下書き保存して、あとから出す",
+   "keywords": [
+    "下書き",
+    "保存",
+    "あとで",
+    "途中"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "すぐに出さないときは、下の「下書き保存」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "下書き保存",
+       "box": {
+        "x": 136.65625,
+        "y": 780,
+        "w": 116.671875,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧に「下書き」で残りました。続きを入れるときは、この稟議「S26Cm-001」を押して開きます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "S26Cm-001",
+       "box": {
+        "x": 29,
+        "y": 322.5,
+        "w": 75.859375,
+        "h": 16,
+        "tag": "span",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 64, 175)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "下書きを開きました。続きから入力して申請できます。"
+   }
+  },
+  {
+   "id": "rg-report-redo",
+   "title": "差戻しされた報告に領収書を付けて出し直す",
+   "keywords": [
+    "報告",
+    "報告差戻し",
+    "差戻し",
+    "領収書",
+    "出し直し",
+    "再申請"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧の「報告差戻し」の稟議「S26Cm-001」を押して開きましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "S26Cm-001",
+       "box": {
+        "x": 29,
+        "y": 322.5,
+        "w": 75.859375,
+        "h": 16,
+        "tag": "span",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 64, 175)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "差戻しの理由(宿泊費の領収書を付けてください)が出ています。「✏️ 報告書を再編集して再申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "報告書を再編集して再申請する",
+       "box": {
+        "x": 84.40625,
+        "y": 779.796875,
+        "w": 221.1875,
+        "h": 37,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "宿泊費の行の領収書を「あり」に変えましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "あり",
+       "label": "宿泊費の領収書",
+       "box": {
+        "x": 296.078125,
+        "y": 399,
+        "w": 80.65625,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "あり",
+          "label": "あり"
+         },
+         {
+          "value": "なし",
+          "label": "なし"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "領収書の「📷 カメラで撮影」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "カメラで撮影",
+       "box": {
+        "x": 44,
+        "y": 368.5625,
+        "w": 146,
+        "h": 107,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgba(251, 146, 60, 0.024)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "体験では、写真を選んだことにして進みます。実際はカメラが開くので、領収書を撮ってください。"
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った領収書を、宿泊費の行に紐づけます。宿泊費の行の「領収書を選択(必須)」で、いま撮った領収書を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "r20261217サンプルホテル東京_9800長町一郎a",
+       "label": "紐づける領収書",
+       "box": {
+        "x": 195.734375,
+        "y": 399,
+        "w": 181.3125,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "領収書を選択(必須)"
+         },
+         {
+          "value": "r20261217サンプルホテル東京_9800長町一郎a",
+          "label": "r20261217サンプルホテル東京_9800長町一郎a"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "06.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「報告を申請する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "報告を申請する",
+       "box": {
+        "x": 245.3125,
+        "y": 778.140625,
+        "w": 117.6875,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "07.webp",
+    "width": 390,
+    "height": 844,
+    "say": "領収書を付けて、報告を出し直しました。"
+   }
+  },
+  {
+   "id": "rg-report-row",
+   "title": "報告の明細の行を足して下書き保存する",
+   "keywords": [
+    "報告",
+    "行追加",
+    "行",
+    "足す",
+    "帰り",
+    "下書き保存",
+    "ファイル"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "帰りの新幹線代が抜けていました。交通費明細の「＋ 行追加」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "＋ 行追加",
+       "box": {
+        "x": 294.5,
+        "y": 409,
+        "w": 68.5,
+        "h": 26,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "11px",
+         "fontWeight": "700",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "2行目に、日付「2026-12-18」、種別「新幹線」、出発「東京」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "2026-12-18",
+       "label": "日付",
+       "box": {
+        "x": 37,
+        "y": 383,
+        "w": 130,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "新幹線",
+       "label": "種別",
+       "box": {
+        "x": 187,
+        "y": 384,
+        "w": 80,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "新幹線",
+          "label": "新幹線"
+         },
+         {
+          "value": "電車",
+          "label": "電車"
+         },
+         {
+          "value": "飛行機",
+          "label": "飛行機"
+         },
+         {
+          "value": "タクシー",
+          "label": "タクシー"
+         },
+         {
+          "value": "高速",
+          "label": "高速"
+         },
+         {
+          "value": "レンタカー",
+          "label": "レンタカー"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "東京",
+       "label": "出発",
+       "box": {
+        "x": 287,
+        "y": 384,
+        "w": 69.984375,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "続けて、到着「仙台」、金額「11410」を入力して、領収書を「あり」にしましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "仙台",
+       "label": "到着",
+       "box": {
+        "x": 117,
+        "y": 399,
+        "w": 70,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "11410",
+       "label": "金額",
+       "box": {
+        "x": 207,
+        "y": 399,
+        "w": 80,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "あり",
+       "label": "領収書",
+       "box": {
+        "x": 307,
+        "y": 399,
+        "w": 70,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "選択"
+         },
+         {
+          "value": "あり",
+          "label": "あり"
+         },
+         {
+          "value": "なし",
+          "label": "なし"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "スマホに入っている領収書の写真を使うので「📁 ファイルを選択」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "ファイルを選択",
+       "box": {
+        "x": 200,
+        "y": 368.5625,
+        "w": 146,
+        "h": 107,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgba(59, 130, 246, 0.024)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "体験では、選んだことにして進みます。"
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "2行目の「領収書を選択(必須)」で、いま選んだ領収書を選んで紐づけましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "r20261218サンプル鉄道_11410長町一郎a",
+       "label": "紐づける領収書",
+       "box": {
+        "x": 217,
+        "y": 399,
+        "w": 160,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "領収書を選択(必須)"
+         },
+         {
+          "value": "r20261218サンプル鉄道_11410長町一郎a",
+          "label": "r20261218サンプル鉄道_11410長町一郎a"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "06.webp",
+     "width": 390,
+     "height": 844,
+     "say": "続きはあとで出すので、「下書き保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "下書き保存",
+       "box": {
+        "x": 140.109375,
+        "y": 778.140625,
+        "w": 95.203125,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "07.webp",
+    "width": 390,
+    "height": 844,
+    "say": "行を足して下書き保存しました。続きから入力して「報告を申請する」で出します。"
+   }
+  },
+  {
+   "id": "rg-doc-k",
+   "title": "契約書を付ける(3 書類)",
+   "keywords": [
+    "契約",
+    "契約書",
+    "書類",
+    "添付",
+    "契約書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「契約書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "契約書",
+       "box": {
+        "x": 29,
+        "y": 310,
+        "w": 58.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "契約書からは「契約開始日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この契約書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "契約書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-st",
+   "title": "支払通知書を付ける(3 書類)",
+   "keywords": [
+    "支払通知",
+    "通知書",
+    "書類",
+    "添付",
+    "支払通知書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「支払通知書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "支払通知書",
+       "box": {
+        "x": 93.015625,
+        "y": 310,
+        "w": 82.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "支払通知書からは「発行日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この支払通知書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "支払通知書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-cm",
+   "title": "注文書を付ける(3 書類)",
+   "keywords": [
+    "注文",
+    "発注",
+    "書類",
+    "添付",
+    "注文書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「注文書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "注文書",
+       "box": {
+        "x": 357.0625,
+        "y": 310,
+        "w": 58.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "注文書からは「注文日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この注文書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "注文書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-cu",
+   "title": "注文請書を付ける(3 書類)",
+   "keywords": [
+    "注文請書",
+    "請書",
+    "受注",
+    "書類",
+    "添付",
+    "注文請書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「注文請書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "注文請書",
+       "box": {
+        "x": 291.078125,
+        "y": 310,
+        "w": 70.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "注文請書からは「注文請日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この注文請書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "注文請書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-m",
+   "title": "自社見積書を付ける(3 書類)",
+   "keywords": [
+    "自社見積",
+    "見積書",
+    "見積",
+    "書類",
+    "添付",
+    "自社見積書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「自社見積書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "自社見積書",
+       "box": {
+        "x": 279.09375,
+        "y": 310,
+        "w": 82.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "自社見積書からは「見積作成日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この自社見積書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "自社見積書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-s",
+   "title": "自社請求書を付ける(3 書類)",
+   "keywords": [
+    "自社請求",
+    "請求書",
+    "請求",
+    "書類",
+    "添付",
+    "自社請求書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「自社請求書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "自社請求書",
+       "box": {
+        "x": 279.109375,
+        "y": 310,
+        "w": 82.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "自社請求書からは「請求書発行日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この自社請求書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "自社請求書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-ms",
+   "title": "未分類書類を付ける(3 書類)",
+   "keywords": [
+    "未分類",
+    "その他の書類",
+    "どれにも当たらない",
+    "書類",
+    "添付",
+    "未分類書類"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「未分類書類」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "未分類書類",
+       "box": {
+        "x": 279.125,
+        "y": 310,
+        "w": 82.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "未分類書類からは「日付」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この未分類書類を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 600.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "未分類書類を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-gst",
+   "title": "業者支払通知書を付ける(3 書類)",
+   "keywords": [
+    "業者支払通知",
+    "支払通知",
+    "書類",
+    "添付",
+    "業者支払通知書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「業者支払通知書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "業者支払通知書",
+       "box": {
+        "x": 255.140625,
+        "y": 310,
+        "w": 106.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "業者支払通知書からは「発行日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この業者支払通知書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 617.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "業者支払通知書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-cf",
+   "title": "口座振替通知書を付ける(3 書類)",
+   "keywords": [
+    "口座振替",
+    "引き落とし",
+    "振替通知",
+    "書類",
+    "添付",
+    "口座振替通知書"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「口座振替通知書」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "口座振替通知書",
+       "box": {
+        "x": 255.15625,
+        "y": 310,
+        "w": 106.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "口座振替通知書からは「発行日」を読み取ります。"
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この口座振替通知書を稟議に添付しますか?\n\nサンプル商事 / ¥45,000\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "読み取った金額を想定予算額に入れるか聞かれています。予算は自分で入れるので「入れない」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "入れない",
+       "box": {
+        "x": 199,
+        "y": 617.59375,
+        "w": 149,
+        "h": 38,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みに入りました。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "口座振替通知書を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-doc-rss",
+   "title": "稟議証明書類を付ける(3 書類)",
+   "keywords": [
+    "証明",
+    "写真",
+    "懇親会の写真",
+    "慶弔",
+    "証拠",
+    "書類",
+    "添付",
+    "稟議証明書類"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「あり」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "あり",
+       "box": {
+        "x": 29,
+        "y": 237,
+        "w": 163,
+        "h": 39,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "10px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類で「稟議証明書類」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "稟議証明書類",
+       "box": {
+        "x": 267.171875,
+        "y": 310,
+        "w": 94.015625,
+        "h": 31,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「📷 書類を撮る」を押しましょう。",
+     "targets": [
+      {
+       "type": "upload",
+       "label": "書類を撮る",
+       "box": {
+        "x": 29,
+        "y": 377,
+        "w": 162,
+        "h": 49.59375,
+        "tag": "label",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.04)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この稟議証明書類を稟議に添付しますか?\n\n(稟議証明書類。取引先・金額はありません)\n\n【OK】 = 添付する(BOXに保存されます)\n【キャンセル】 = 添付しない(この書類は破棄されます)"
+        }
+       ]
+      }
+     ],
+     "note": "体験では、撮ったことにして進みます。"
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "稟議証明書類は読み取りをしないで、そのまま保存されます。「次へ →」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "次へ",
+       "box": {
+        "x": 199,
+        "y": 780,
+        "w": 179,
+        "h": 46,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "800",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "05.webp",
+    "width": 390,
+    "height": 844,
+    "say": "稟議証明書類を付けて「4 内容」の段に進みました。"
+   }
+  },
+  {
+   "id": "rg-docs-fix",
+   "title": "読み取った書類の内容を直す(✏ 直す)",
+   "keywords": [
+    "直す",
+    "読み取り",
+    "間違い",
+    "取引先",
+    "金額",
+    "日付",
+    "書類"
+   ],
+   "intro": "書類の読み取りが間違っていたときは「✏ 直す」で直します。直すと、保存される名前も付け直されます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "アップロード済みの書類の「✏ 直す」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "✏ 直す",
+       "box": {
+        "x": 267.6875,
+        "y": 486.09375,
+        "w": 46.3125,
+        "h": 23,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "12.5px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "取引先を「サンプル商事株式会社」、金額(円)を「48000」に直しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "サンプル商事株式会社",
+       "label": "取引先",
+       "box": {
+        "x": 39,
+        "y": 347.5625,
+        "w": 312,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "fill",
+       "value": "48000",
+       "label": "金額(円)",
+       "box": {
+        "x": 39,
+        "y": 423.5625,
+        "w": 312,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "日付も違っていました。日付の横の「消す」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "消す",
+       "box": {
+        "x": 304.984375,
+        "y": 488.5625,
+        "w": 46.015625,
+        "h": 30,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(203, 213, 225)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.08)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「2026-12-05」を入力して、「確定して保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "2026-12-05",
+       "label": "日付",
+       "box": {
+        "x": 39,
+        "y": 499.5625,
+        "w": 312,
+        "h": 48,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "click",
+       "label": "確定して保存",
+       "box": {
+        "x": 249.90625,
+        "y": 565.5625,
+        "w": 101.09375,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ],
+     "note": "直さずに閉じるときは「キャンセル」を押します。"
+    }
+   ],
+   "final": {
+    "image": "05.webp",
+    "width": 390,
+    "height": 844,
+    "say": "書類の内容を直して保存しました。"
+   }
+  },
+  {
+   "id": "rg-docs-fix-type",
+   "title": "書類の種類を選び間違えたとき",
+   "keywords": [
+    "種類",
+    "間違えた",
+    "直す",
+    "書類",
+    "選び直し"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "本当は請求書なのに「業者見積書」で撮ってしまいました。「✏ 直す」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "✏ 直す",
+       "box": {
+        "x": 267.6875,
+        "y": 486.09375,
+        "w": 46.3125,
+        "h": 23,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "12.5px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "書類の種類を「業者請求書」に変えて、「確定して保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "業者請求書",
+       "label": "書類の種類",
+       "box": {
+        "x": 39,
+        "y": 271.5625,
+        "w": 312,
+        "h": 46,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "k",
+          "label": "契約書"
+         },
+         {
+          "value": "st",
+          "label": "支払通知書"
+         },
+         {
+          "value": "gm",
+          "label": "業者見積書"
+         },
+         {
+          "value": "gs",
+          "label": "業者請求書"
+         },
+         {
+          "value": "cm",
+          "label": "注文書"
+         },
+         {
+          "value": "cu",
+          "label": "注文請書"
+         },
+         {
+          "value": "m",
+          "label": "自社見積書"
+         },
+         {
+          "value": "s",
+          "label": "自社請求書"
+         },
+         {
+          "value": "ms",
+          "label": "未分類書類"
+         },
+         {
+          "value": "gst",
+          "label": "業者支払通知書"
+         },
+         {
+          "value": "cf",
+          "label": "口座振替通知書"
+         },
+         {
+          "value": "rss",
+          "label": "稟議証明書類"
+         }
+        ],
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "click",
+       "label": "確定して保存",
+       "box": {
+        "x": 249.90625,
+        "y": 565.5625,
+        "w": 101.09375,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "書類の種類を業者請求書に直しました。"
+   }
+  },
+  {
+   "id": "rg-docs-fix-cancel",
+   "title": "書類を直すのをやめる",
+   "keywords": [
+    "キャンセル",
+    "やめる",
+    "直す",
+    "書類"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「✏ 直す」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "✏ 直す",
+       "box": {
+        "x": 267.6875,
+        "y": 486.09375,
+        "w": 46.3125,
+        "h": 23,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "12.5px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "直さないことにしました。「キャンセル」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "キャンセル",
+       "box": {
+        "x": 150.703125,
+        "y": 565.5625,
+        "w": 91.203125,
+        "h": 31,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "直さずに閉じました。"
+   }
+  },
+  {
+   "id": "rg-docs-del",
+   "title": "付けた書類を消す(✕)",
+   "keywords": [
+    "削除",
+    "消す",
+    "✕",
+    "間違えた",
+    "書類"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "違う書類を付けてしまいました。書類の右の「✕」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "✕",
+       "box": {
+        "x": 324,
+        "y": 484.59375,
+        "w": 26,
+        "h": 26,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "11px",
+         "fontWeight": "400",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgb(127, 29, 29)",
+         "radius": "50%",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "「gm20261208サンプル商事45000a.pdf」を削除します。\n\nBOX上のファイルも削除されます(BOXのゴミ箱から復元可能)。\nよろしいですか?"
+        }
+       ]
+      }
+     ],
+     "note": "確認が出たら「OK」を押します。BOXのファイルも消えます(BOXのゴミ箱から戻せます)。"
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "書類を消しました。"
+   }
+  }
+ ]
+}

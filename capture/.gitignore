@@ -1,0 +1,8 @@
+node_modules
+out_guide
+courses/data
+__pycache__
+site/kintai/app.js
+site/kintai/app.css
+site/ringi/app.js
+site/ringi/globals.css

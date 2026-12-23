@@ -1,0 +1,6270 @@
+{
+ "id": "kintai_emp_approver",
+ "app": "勤怠",
+ "title": "勤怠アプリ 社員兼承認者",
+ "device": "mobile",
+ "chapters": [
+  {
+   "id": "k-ea-mode",
+   "title": "モードを選ぶ",
+   "keywords": [
+    "モード",
+    "モード選択",
+    "勤怠入力",
+    "有給確認",
+    "承認作業",
+    "ポータル",
+    "ログイン"
+   ],
+   "intro": "社員兼承認者は、自分の勤怠の入力と、担当の社員の承認の両方を行います。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "統合業務ポータルで「勤怠管理」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "勤怠管理",
+       "box": {
+        "x": 20,
+        "y": 237.8125,
+        "w": 167,
+        "h": 240.1875,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "24px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "モードを選ぶ画面です。「勤怠入力」「有給確認」「承認作業」の3つから選びます。"
+   }
+  },
+  {
+   "id": "k-ea-input",
+   "title": "自分の勤怠を入力して申請する",
+   "keywords": [
+    "勤怠入力",
+    "申請",
+    "出勤",
+    "退勤",
+    "始業",
+    "終業"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "自分の勤怠を入力するので「勤怠入力」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "勤怠入力",
+       "box": {
+        "x": 49,
+        "y": 326,
+        "w": 292,
+        "h": 76,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "始業「08:00」、終業「17:00」を入力して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "08:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "17:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "0.4"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "申請できました。自分の勤怠も、担当の承認者が承認します。"
+   }
+  },
+  {
+   "id": "k-ea-paid",
+   "title": "有給の残り日数を確認する",
+   "keywords": [
+    "有給",
+    "有休",
+    "残日数",
+    "残り",
+    "有給確認",
+    "年5日",
+    "付与"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「有給確認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給確認",
+       "box": {
+        "x": 49,
+        "y": 418,
+        "w": 292,
+        "h": 76,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(5, 150, 105)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "有給の残り日数、年5日の取得状況、次回の付与日を確認できます。"
+   }
+  },
+  {
+   "id": "k-ea-e01",
+   "title": "ログイン画面操作",
+   "keywords": [
+    "ログイン",
+    "サインイン",
+    "社員番号",
+    "パスワード",
+    "ID",
+    "入れない"
+   ],
+   "intro": "勤怠アプリを開くと、最初にログイン画面が表示されます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "社員番号の欄に「0005」、パスワードの欄に「pass0000」を入力して、「ログイン」ボタンを押してみましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "0005",
+       "label": "社員番号",
+       "box": {
+        "x": 49,
+        "y": 358,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "pass0000",
+       "label": "パスワード",
+       "box": {
+        "x": 49,
+        "y": 448,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "ログイン",
+       "box": {
+        "x": 49,
+        "y": 514,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログインできました。統合業務ポータルが表示されます。"
+   }
+  },
+  {
+   "id": "k-ea-e02",
+   "title": "初回ログインとパスワード変更",
+   "keywords": [
+    "初回",
+    "初めて",
+    "パスワード変更",
+    "初期パスワード",
+    "pass0000",
+    "ログイン"
+   ],
+   "intro": "初めてログインしたとき(初期パスワードのとき)は、パスワードの変更画面が出ます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "社員番号「0005」と、会社から伝えられた初期パスワード「pass0000」でログインしましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "0005",
+       "label": "社員番号",
+       "box": {
+        "x": 49,
+        "y": 358,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "pass0000",
+       "label": "パスワード",
+       "box": {
+        "x": 49,
+        "y": 448,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "ログイン",
+       "box": {
+        "x": 49,
+        "y": 514,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "パスワードの変更画面が出ました。新しいパスワード「sendai2026」を2回入力して、「パスワードを変更して続ける」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "sendai2026",
+       "label": "新しいパスワード",
+       "box": {
+        "x": 41,
+        "y": 403,
+        "w": 308,
+        "h": 46,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "fill",
+       "value": "sendai2026",
+       "label": "確認用",
+       "box": {
+        "x": 41,
+        "y": 485,
+        "w": 308,
+        "h": 46,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "click",
+       "label": "変更",
+       "box": {
+        "x": 41,
+        "y": 547,
+        "w": 308,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       },
+       "dialogs": [
+        {
+         "type": "alert",
+         "message": "パスワードを変更しました。引き続きご利用ください。"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "パスワードを変更できました。次からは新しいパスワードでログインします。"
+   }
+  },
+  {
+   "id": "k-ea-e05",
+   "title": "前回の時間をコピーして申請する",
+   "keywords": [
+    "コピー",
+    "前回",
+    "同じ時間",
+    "時間",
+    "申請"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "前の日と同じ時間で働いた日は「前回の時間をコピー」を押すと、始業・終業・休憩がまとめて入ります。押してみましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "前回の時間をコピー",
+       "box": {
+        "x": 197.984375,
+        "y": 59,
+        "w": 150.015625,
+        "h": 28,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "700",
+         "paddingLeft": "12px",
+         "textAlign": "center",
+         "background": "rgb(16, 185, 129)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "時間が入りました。内容を確かめて「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "コピーした時間で申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e06",
+   "title": "一時保存して、あとから申請する",
+   "keywords": [
+    "保存",
+    "一時保存",
+    "下書き",
+    "保",
+    "あとで",
+    "申請"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "まだ申請しないで、入力だけ残しておくこともできます。始業「08:00」、終業「18:00」を入力して「保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "08:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "18:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "保存",
+       "box": {
+        "x": 102.015625,
+        "y": 780,
+        "w": 129.984375,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(54, 89, 168)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行に「保」(保存のみ・未申請)のマークが付きました。上の「今月の未対応」にも「未申請 1日」と出ます。もう一度10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 393,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "保存した内容が入っています。このまま「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "05.webp",
+    "width": 390,
+    "height": 844,
+    "say": "保存しておいた勤怠を申請できました。「保」のままだと承認者には届かないので、忘れずに申請しましょう。"
+   }
+  },
+  {
+   "id": "k-ea-e07",
+   "title": "有給休暇(1日)を申請する",
+   "keywords": [
+    "有給",
+    "有休",
+    "年休",
+    "休暇",
+    "1日",
+    "休み",
+    "有給申請"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "11日(金)に有給休暇を取ります。11日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "11日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「ステータス・申請区分」で「有給(1日)」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "有給(1日)",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "有給(1日)のときは勤務時間の入力はいりません(時間の欄は入力できなくなります)。「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "有給休暇を申請できました。残りの日数は「有給確認」で見られます。"
+   }
+  },
+  {
+   "id": "k-ea-e08",
+   "title": "有給休暇(半日)を申請する",
+   "keywords": [
+    "有給",
+    "有休",
+    "半日",
+    "半休",
+    "午前",
+    "午後",
+    "休暇"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "11日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "11日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請区分で「有給(半日)」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "有給(半日)",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "半日は働いた時間を入れます。始業「08:00」、終業「13:00」(休憩1時間で4時間)を入力して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "08:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "13:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "0.4"
+        },
+        "fixed": true
+       }
+      }
+     ],
+     "note": "有給(半日)は4時間を超えて働けません。超えるときは備考に残りの時間を書いて、担当営業に連絡します。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "有給(半日)を申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e09",
+   "title": "遅刻・早退を申請する",
+   "keywords": [
+    "遅刻",
+    "早退",
+    "遅れ",
+    "途中で帰る"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請区分で「遅刻・早退」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "遅刻・早退",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "実際に働いた時間を入れます。始業「10:00」、終業「17:00」、備考に「通院のため」と入力して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "10:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "17:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "通院のため",
+       "label": "備考",
+       "box": {
+        "x": 42,
+        "y": 642,
+        "w": 306,
+        "h": 80,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "0.4"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "遅刻・早退を申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e10",
+   "title": "欠勤を申請する",
+   "keywords": [
+    "欠勤",
+    "休み",
+    "病欠",
+    "体調不良"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請区分で「欠勤」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "欠勤",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "欠勤のときは勤務時間の入力はいりません。「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "欠勤を申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e11",
+   "title": "特別休暇(特休)を申請する",
+   "keywords": [
+    "特別",
+    "特休",
+    "慶弔",
+    "忌引",
+    "休暇",
+    "特別休暇"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "11日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "11日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請区分で「特別(1日)」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "特別(1日)",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "特休は理由の備考が必須です。備考に「親族の葬儀のため」と入力して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "親族の葬儀のため",
+       "label": "備考",
+       "box": {
+        "x": 42,
+        "y": 622,
+        "w": 306,
+        "h": 80,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "0.4"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "特別休暇を申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e12",
+   "title": "振替を申請する(この日は休み)",
+   "keywords": [
+    "振替",
+    "振休",
+    "振り替え",
+    "休日出勤",
+    "代休",
+    "休み"
+   ],
+   "intro": "振替は「休む日」と「代わりに出勤する日」の2日をセットで申請します。この章は「休む日」から入力する方法です。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "11日(金)を休んで、12日(土)に出勤します。11日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "11日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請区分で「振替」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "振替",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "11日はどちらかを聞かれます。11日は休むので「① この日は休み」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "① この日は休み",
+       "box": {
+        "x": 41,
+        "y": 368,
+        "w": 308,
+        "h": 56,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(8, 145, 178)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "振替先日付(代わりに出勤する日)に「2026-12-12」を入力して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "2026-12-12",
+       "label": "振替先日付",
+       "box": {
+        "x": 55,
+        "y": 450,
+        "w": 280,
+        "h": 46,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "0.4"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "自動で12日(出勤する日)の画面に移りました。時間が決まっていれば入力して申請します。始業「08:00」、終業「17:00」を入れて「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "08:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 311,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "17:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 311,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ],
+     "note": "まだ時間が決まっていないときは「保存」だけ押して、決まったら入力して「申請」します。"
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "振替を申請できました。11日は振替の休日、12日はその振替日になります。"
+   }
+  },
+  {
+   "id": "k-ea-e13",
+   "title": "振替を申請する(この日は出勤)",
+   "keywords": [
+    "振替",
+    "振休",
+    "振り替え",
+    "休日出勤",
+    "代休",
+    "出勤"
+   ],
+   "intro": "休日に出勤した日から入力する方法です。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "12日(土)に出勤して、14日(月)に休みます。12日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "12日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgba(23, 37, 84, 0.3)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請区分で「振替」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "振替",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "12日は出勤したので「② この日は出勤」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "② この日は出勤",
+       "box": {
+        "x": 41,
+        "y": 436,
+        "w": 308,
+        "h": 56,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(249, 115, 22)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "12日に働いた時間を入れます。始業「08:00」、終業「17:00」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "08:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 170,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "17:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 170,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "振替先日付(代わりに休む日)に「2026-12-14」を入力して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "2026-12-14",
+       "label": "振替先日付",
+       "box": {
+        "x": 55,
+        "y": 604,
+        "w": 280,
+        "h": 46,
+        "tag": "input",
+        "type": "date",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "0.4"
+        },
+        "fixed": true
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "12月14日はお休みで間違いないですね？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "振替を申請できました。12日が出勤、14日が振替の休日として登録されます。"
+   }
+  },
+  {
+   "id": "k-ea-e14",
+   "title": "派遣先指示の休日を申請する",
+   "keywords": [
+    "派遣先指示",
+    "現場都合",
+    "中止",
+    "休工",
+    "雨天",
+    "休日"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "11日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "11日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "現場の都合で休みになった日は、申請区分で「派遣先指示休日」を選びます。選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "派遣先指示休日",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "理由の備考が必須です。備考に「現場の作業中止のため」と入力して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "現場の作業中止のため",
+       "label": "備考",
+       "box": {
+        "x": 42,
+        "y": 621.5,
+        "w": 306,
+        "h": 80,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "0.4"
+        },
+        "fixed": true
+       }
+      }
+     ],
+     "note": "派遣先指示のときは、担当営業へも必ず連絡してください。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "派遣先指示休日を申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e15",
+   "title": "否認された勤怠を直して申請し直す",
+   "keywords": [
+    "否認",
+    "差戻し",
+    "差し戻し",
+    "却下",
+    "再申請",
+    "修正",
+    "否"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「今月の未対応」に「差戻し 1日」と出ています。押すと否認された日が開きます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し",
+       "box": {
+        "x": 30,
+        "y": 209,
+        "w": 83.84375,
+        "h": 30,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(252, 165, 165)",
+         "fontSize": "12px",
+         "fontWeight": "700",
+         "paddingLeft": "12px",
+         "textAlign": "center",
+         "background": "rgba(239, 68, 68, 0.2)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "9日が否認されました。終業を「17:00」に直して、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "17:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 170,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "直した内容で申請し直せました。"
+   }
+  },
+  {
+   "id": "k-ea-e16",
+   "title": "申請を取り消す(リセット)",
+   "keywords": [
+    "取消",
+    "取り消し",
+    "キャンセル",
+    "リセット",
+    "間違えた",
+    "削除",
+    "申請中"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日は申請中(承認待ち)です。申請中の日は直せないので、取り消して入力し直します。10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「リセット」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "リセット",
+       "box": {
+        "x": 284,
+        "y": 778,
+        "w": 90,
+        "h": 50,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(252, 165, 165)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgba(127, 29, 29, 0.5)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この日の入力をすべてリセットして、勤怠データを完全に削除しますか？\n（保存済み・申請中の内容も消えます。元には戻せません）"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "10日の申請を取り消しました。入力し直して、もう一度申請できます。"
+   }
+  },
+  {
+   "id": "k-ea-e17",
+   "title": "前の月の勤怠を見る",
+   "keywords": [
+    "先月",
+    "前月",
+    "月の切り替え",
+    "過去",
+    "履歴",
+    "翌月"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧の上の「◀」を押すと前の月に、「▶」を押すと次の月に切り替わります。「◀」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "前の月",
+       "box": {
+        "x": 25,
+        "y": 70,
+        "w": 24,
+        "h": 24,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "18px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(0, 0, 0, 0.2)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "11月の勤怠が表示されました。"
+   }
+  },
+  {
+   "id": "k-ea-e19",
+   "title": "2か月先までの有給予定を記入する",
+   "keywords": [
+    "有給予定",
+    "有給",
+    "予定",
+    "2か月",
+    "先の予定"
+   ],
+   "intro": "有給休暇を取る予定が決まっていたら、2か月先まで前もって記入しておきます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧の上にある緑のボタン「2か月先までの有給予定記入」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給予定記入",
+       "box": {
+        "x": 17,
+        "y": 112,
+        "w": 356,
+        "h": 36,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(5, 150, 105, 0.8)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「有給予定を登録する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給予定を登録する",
+       "box": {
+        "x": 17,
+        "y": 106,
+        "w": 356,
+        "h": 52,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "2027年1月8日(金)に1日休む予定を入れます。「有給取得開始日」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給取得開始日",
+       "box": {
+        "x": 34,
+        "y": 157.5,
+        "w": 157,
+        "h": 62,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "left",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "カレンダーが出ました。2027年1月の「8」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1月8日",
+       "box": {
+        "x": 261.703125,
+        "y": 330,
+        "w": 39.140625,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "続けて終了日を選びます。1日だけなので、もう一度「8」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1月8日",
+       "box": {
+        "x": 261.703125,
+        "y": 330,
+        "w": 39.140625,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(16, 185, 129)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "06.webp",
+     "width": 390,
+     "height": 844,
+     "say": "開始日と終了日が1月8日になりました。「1日」が選ばれていることを確かめて、「登録する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "登録する",
+       "box": {
+        "x": 146.671875,
+        "y": 350.5,
+        "w": 209.328125,
+        "h": 40,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(16, 185, 129)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "07.webp",
+    "width": 390,
+    "height": 844,
+    "say": "有給予定を登録できました。勤怠一覧の1月8日に「有給使用予定日」と出ます。"
+   }
+  },
+  {
+   "id": "k-ea-e20",
+   "title": "パスワードを変更する",
+   "keywords": [
+    "パスワード",
+    "変更",
+    "鍵",
+    "パスワード変更"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "右上の鍵のボタンを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "鍵",
+       "box": {
+        "x": 313,
+        "y": 16,
+        "w": 34,
+        "h": 34,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgba(0, 0, 0, 0.2)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "新しいパスワード「sendai2027」を2回入力して、「変更を保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "sendai2027",
+       "label": "新しいパスワード",
+       "box": {
+        "x": 41,
+        "y": 362,
+        "w": 308,
+        "h": 46,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "fill",
+       "value": "sendai2027",
+       "label": "確認用",
+       "box": {
+        "x": 41,
+        "y": 444,
+        "w": 308,
+        "h": 46,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "click",
+       "label": "変更を保存",
+       "box": {
+        "x": 41,
+        "y": 506,
+        "w": 308,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       },
+       "dialogs": [
+        {
+         "type": "alert",
+         "message": "パスワードを変更しました"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "パスワードを変更できました。"
+   }
+  },
+  {
+   "id": "k-ea-e21",
+   "title": "ログアウトする",
+   "keywords": [
+    "ログアウト",
+    "終了",
+    "閉じる",
+    "サインアウト"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "右上の「ログアウト」のボタン(扉のマーク)を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログアウト",
+       "box": {
+        "x": 355,
+        "y": 24,
+        "w": 18,
+        "h": 18,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(191, 219, 254)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログアウトしました。ログイン画面に戻ります。"
+   }
+  },
+  {
+   "id": "k-ea-e22",
+   "title": "IDを記憶してログインする",
+   "keywords": [
+    "ID",
+    "記憶",
+    "社員番号",
+    "覚える",
+    "保存",
+    "ログイン",
+    "毎回"
+   ],
+   "intro": "「IDを記憶」にチェックを入れてログインすると、次から社員番号が最初から入った状態になります。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "社員番号の欄の右上にある「IDを記憶」にチェックを入れましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "IDを記憶",
+       "box": {
+        "x": 282.171875,
+        "y": 331,
+        "w": 13,
+        "h": 14,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "社員番号「0005」、パスワード「pass0000」を入力して、「ログイン」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "0005",
+       "label": "社員番号",
+       "box": {
+        "x": 49,
+        "y": 358,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "pass0000",
+       "label": "パスワード",
+       "box": {
+        "x": 49,
+        "y": 448,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "ログイン",
+       "box": {
+        "x": 49,
+        "y": 514,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログインできました。次からは社員番号が入った状態でログイン画面が開きます。"
+   }
+  },
+  {
+   "id": "k-ea-e23",
+   "title": "パスワードを忘れたとき",
+   "keywords": [
+    "パスワード",
+    "忘れた",
+    "わからない",
+    "再設定",
+    "リセット",
+    "ログインできない"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "ログイン画面の下にある「パスワードを忘れた場合」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "パスワードを忘れた場合",
+       "box": {
+        "x": 128.984375,
+        "y": 584,
+        "w": 132.015625,
+        "h": 16,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(156, 163, 175)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "自分の社員番号「0005」を入力して、「リセット申請を送る」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "0005",
+       "label": "ID",
+       "box": {
+        "x": 49,
+        "y": 441,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "リセット申請を送る",
+       "box": {
+        "x": 49,
+        "y": 507,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(239, 68, 68)",
+         "radius": "8px",
+         "opacity": "0.5"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "登録されているメールアドレスに、再設定用のリンクが送られました。「ログイン画面へ戻る」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログイン画面へ戻る",
+       "box": {
+        "x": 49,
+        "y": 548,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "メールのリンクを開いて、新しいパスワードを決めます。メールが届かないときは担当営業に連絡してください。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログイン画面に戻りました。メールのリンクで新しいパスワードを決めたら、そのパスワードでログインします。"
+   }
+  },
+  {
+   "id": "k-ea-e24",
+   "title": "パスワードの再設定をやめて戻る",
+   "keywords": [
+    "パスワード",
+    "再設定",
+    "戻る",
+    "やめる",
+    "ログインへ戻る"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「パスワードを忘れた場合」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "パスワードを忘れた場合",
+       "box": {
+        "x": 128.984375,
+        "y": 584,
+        "w": 132.015625,
+        "h": 16,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(156, 163, 175)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "やっぱりパスワードを思い出したときは、左上の「ログインへ戻る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログインへ戻る",
+       "box": {
+        "x": 49,
+        "y": 289,
+        "w": 118,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログイン画面に戻りました。"
+   }
+  },
+  {
+   "id": "k-ea-e25",
+   "title": "休憩の区分を選んで申請する(夜勤)",
+   "keywords": [
+    "休憩",
+    "区分",
+    "深夜休憩",
+    "夜勤",
+    "深夜",
+    "法定深夜休憩",
+    "休憩区分"
+   ],
+   "intro": "休憩の区分は「通常休憩」「深夜休憩」「法定深夜休憩」から選びます。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "夜勤の日です。始業「20:00」、終業「05:00」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "20:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "05:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "休憩の区分を「深夜休憩」に変えて、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "深夜休憩",
+       "label": "休憩の区分",
+       "box": {
+        "x": 152,
+        "y": 212,
+        "w": 196,
+        "h": 44,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "通常休憩",
+          "label": "通常休憩"
+         },
+         {
+          "value": "深夜休憩",
+          "label": "深夜休憩"
+         },
+         {
+          "value": "法定深夜休憩",
+          "label": "法定深夜休憩"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "休憩の区分を変えて申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e26",
+   "title": "休憩を追加する",
+   "keywords": [
+    "休憩",
+    "追加",
+    "休憩を追加",
+    "2回",
+    "深夜休憩",
+    "夜勤",
+    "休憩区分"
+   ],
+   "intro": "区分の違う休憩を取った日は、休憩を追加して2つ(3つ)に分けて入力します。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "始業「17:00」、終業「06:00」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "17:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "06:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "夕方に1時間の通常休憩、夜中に1時間の深夜休憩を取りました。休憩の下の「＋ 休憩を追加」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "＋ 休憩を追加",
+       "box": {
+        "x": 42,
+        "y": 264,
+        "w": 74.703125,
+        "h": 16,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "2つ目の休憩の欄が出ました。時間に「01:00」を入力して、区分で「深夜休憩」を選びましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "01:00",
+       "label": "2つ目の休憩の時間",
+       "box": {
+        "x": 42,
+        "y": 264,
+        "w": 102,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "select",
+       "value": "深夜休憩",
+       "label": "2つ目の休憩の区分",
+       "box": {
+        "x": 152,
+        "y": 264,
+        "w": 160.265625,
+        "h": 44,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(区分を選択)"
+         },
+         {
+          "value": "深夜休憩",
+          "label": "深夜休憩"
+         },
+         {
+          "value": "法定深夜休憩",
+          "label": "法定深夜休憩"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "休憩を2つに分けて申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e27",
+   "title": "追加した休憩を消す",
+   "keywords": [
+    "休憩",
+    "削除",
+    "消す",
+    "✕",
+    "間違えた",
+    "追加"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「＋ 休憩を追加」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "＋ 休憩を追加",
+       "box": {
+        "x": 42,
+        "y": 264,
+        "w": 74.703125,
+        "h": 16,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "追加した休憩がいらなかったときは、右の「✕」を押すと消えます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "✕",
+       "box": {
+        "x": 320.265625,
+        "y": 264,
+        "w": 27.734375,
+        "h": 44,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(248, 113, 113)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "追加した休憩の欄が消えました。"
+   }
+  },
+  {
+   "id": "k-ea-e28",
+   "title": "特殊法定外休日判定にチェックを付ける",
+   "keywords": [
+    "特殊法定外",
+    "休日判定",
+    "〇",
+    "チェック",
+    "休日",
+    "法定外"
+   ],
+   "intro": "特殊法定外休日にあたる日は、勤怠の画面のチェックを入れて申請します。対象かどうか分からないときは担当営業に確認してください。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "13日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "13日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgba(69, 10, 10, 0.3)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "始業「08:00」、終業「17:00」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "08:00",
+       "label": "始業",
+       "box": {
+        "x": 42,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "17:00",
+       "label": "終業",
+       "box": {
+        "x": 203,
+        "y": 132,
+        "w": 145,
+        "h": 44,
+        "tag": "input",
+        "type": "time",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「特殊法定外休日判定 (〇)」にチェックを入れて、「申請」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "特殊法定外休日判定",
+       "box": {
+        "x": 55,
+        "y": 510,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgba(30, 58, 138, 0.5)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "申請",
+       "box": {
+        "x": 244,
+        "y": 780,
+        "w": 130,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "特殊法定外休日として申請できました。"
+   }
+  },
+  {
+   "id": "k-ea-e29",
+   "title": "入力をやめて一覧に戻る",
+   "keywords": [
+    "戻る",
+    "一覧",
+    "やめる",
+    "カレンダー",
+    "閉じる"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "10日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "10日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "入力しないで一覧に戻るときは、左上の「戻る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "戻る",
+       "box": {
+        "x": 17,
+        "y": 18,
+        "w": 50,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "勤怠の一覧に戻りました。保存も申請もしていないので、10日は空のままです。"
+   }
+  },
+  {
+   "id": "k-ea-e30",
+   "title": "振替をやめる(キャンセル)",
+   "keywords": [
+    "振替",
+    "キャンセル",
+    "やめる",
+    "間違えた",
+    "振り替え"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "11日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "11日",
+       "box": {
+        "x": 17,
+        "y": 394,
+        "w": 356,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請区分で「振替」を選びましょう。",
+     "targets": [
+      {
+       "type": "select",
+       "value": "振替",
+       "label": "申請区分",
+       "box": {
+        "x": 42,
+        "y": 429,
+        "w": 306,
+        "h": 52,
+        "tag": "select",
+        "type": "select-one",
+        "options": [
+         {
+          "value": "",
+          "label": "(選択なし)"
+         },
+         {
+          "value": "振替",
+          "label": "振替"
+         },
+         {
+          "value": "遅刻・早退",
+          "label": "遅刻・早退"
+         },
+         {
+          "value": "欠勤",
+          "label": "欠勤"
+         },
+         {
+          "value": "有給(半日)",
+          "label": "有給(半日)"
+         },
+         {
+          "value": "有給(1日)",
+          "label": "有給(1日)"
+         },
+         {
+          "value": "特別(半日)",
+          "label": "特別(半日)"
+         },
+         {
+          "value": "特別(1日)",
+          "label": "特別(1日)"
+         },
+         {
+          "value": "有給(半日)+遅刻早退",
+          "label": "有給(半日)+遅刻早退"
+         },
+         {
+          "value": "派遣先指示休日",
+          "label": "派遣先指示休日"
+         },
+         {
+          "value": "派遣先指示半休",
+          "label": "派遣先指示半休"
+         },
+         {
+          "value": "派遣先指示早退",
+          "label": "派遣先指示早退"
+         }
+        ],
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "間違えて振替を選んだときは「キャンセル」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "キャンセル",
+       "box": {
+        "x": 41,
+        "y": 504,
+        "w": 308,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(54, 89, 168)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "振替をやめました。申請区分は空に戻ります。"
+   }
+  },
+  {
+   "id": "k-ea-e31",
+   "title": "有給予定を半日で登録する",
+   "keywords": [
+    "有給予定",
+    "半日",
+    "半休",
+    "有給",
+    "予定"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「有給予定を登録する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給予定を登録する",
+       "box": {
+        "x": 17,
+        "y": 106,
+        "w": 356,
+        "h": 52,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「有給取得開始日」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給取得開始日",
+       "box": {
+        "x": 34,
+        "y": 157.5,
+        "w": 157,
+        "h": 62,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "left",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "2027年1月の「8」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1月8日",
+       "box": {
+        "x": 261.703125,
+        "y": 330,
+        "w": 39.140625,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "終了日も同じ「8」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1月8日",
+       "box": {
+        "x": 261.703125,
+        "y": 330,
+        "w": 39.140625,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(16, 185, 129)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "半日だけ休むので「半日」を押して、「登録する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "半日",
+       "box": {
+        "x": 199,
+        "y": 231.5,
+        "w": 157,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(191, 219, 254)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "登録する",
+       "box": {
+        "x": 146.671875,
+        "y": 350.5,
+        "w": 209.328125,
+        "h": 40,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(16, 185, 129)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "半日は、開始日と終了日が同じ日のときだけ選べます。"
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "半日の有給予定を登録できました。"
+   }
+  },
+  {
+   "id": "k-ea-e32",
+   "title": "有給予定を何日か続けて登録する",
+   "keywords": [
+    "有給予定",
+    "連休",
+    "複数日",
+    "何日",
+    "終了日",
+    "有給",
+    "予定"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「有給予定を登録する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給予定を登録する",
+       "box": {
+        "x": 17,
+        "y": 106,
+        "w": 356,
+        "h": 52,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "1月6日(水)から8日(金)まで休む予定を入れます。「有給取得開始日」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給取得開始日",
+       "box": {
+        "x": 34,
+        "y": 157.5,
+        "w": 157,
+        "h": 62,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "left",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "2027年1月の「6」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1月6日",
+       "box": {
+        "x": 175.421875,
+        "y": 330,
+        "w": 39.140625,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "04.webp",
+     "width": 390,
+     "height": 844,
+     "say": "続けて終了日を選びます。「8」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "1月8日",
+       "box": {
+        "x": 261.703125,
+        "y": 330,
+        "w": 39.140625,
+        "h": 36,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.05)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "05.webp",
+     "width": 390,
+     "height": 844,
+     "say": "1月6日〜1月8日になりました。「登録する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "登録する",
+       "box": {
+        "x": 146.671875,
+        "y": 379,
+        "w": 209.328125,
+        "h": 40,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(16, 185, 129)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "06.webp",
+    "width": 390,
+    "height": 844,
+    "say": "3日分の有給予定を登録できました。期間の中の土日祝は登録されません。"
+   }
+  },
+  {
+   "id": "k-ea-e33",
+   "title": "有給予定の登録をやめる",
+   "keywords": [
+    "有給予定",
+    "やめる",
+    "キャンセル",
+    "有給",
+    "予定"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「有給予定を登録する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "有給予定を登録する",
+       "box": {
+        "x": 17,
+        "y": 106,
+        "w": 356,
+        "h": 52,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "登録しないときは「やめる」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "やめる",
+       "box": {
+        "x": 34,
+        "y": 379,
+        "w": 104.671875,
+        "h": 40,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.1)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "入力欄が閉じました。何も登録されていません。"
+   }
+  },
+  {
+   "id": "k-ea-e34",
+   "title": "有給予定を取り消す",
+   "keywords": [
+    "有給予定",
+    "取消",
+    "取り消し",
+    "削除",
+    "キャンセル",
+    "有給",
+    "予定"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「登録した有給予定」に1月8日の予定があります。休まないことになったので、右の「取消」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "取消",
+       "box": {
+        "x": 307.984375,
+        "y": 229,
+        "w": 48.015625,
+        "h": 28,
+        "tag": "button",
+        "type": "button",
+        "style": {
+         "color": "rgb(254, 202, 202)",
+         "fontSize": "12px",
+         "fontWeight": "700",
+         "paddingLeft": "12px",
+         "textAlign": "center",
+         "background": "rgba(239, 68, 68, 0.15)",
+         "radius": "9999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "1月8日(金) の有給予定を取り消しますか？"
+        }
+       ]
+      }
+     ],
+     "note": "確認の画面が出たら「OK」を押します。"
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "予定を取り消しました。左上の「戻る」を押して、勤怠の一覧に戻りましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "戻る",
+       "box": {
+        "x": 13,
+        "y": 11,
+        "w": 68,
+        "h": 32,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.1)",
+         "radius": "9999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "勤怠の一覧に戻りました。1月8日の「有給使用予定日」は消えています。"
+   }
+  },
+  {
+   "id": "k-ea-e35",
+   "title": "有給確認の画面から戻る",
+   "keywords": [
+    "有給確認",
+    "戻る",
+    "モード",
+    "有給"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "有給を確認したら、左上の「戻る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "戻る",
+       "box": {
+        "x": 13,
+        "y": 11,
+        "w": 68,
+        "h": 32,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "6px",
+         "textAlign": "center",
+         "background": "rgba(255, 255, 255, 0.1)",
+         "radius": "9999px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "モードを選ぶ画面に戻りました。"
+   }
+  },
+  {
+   "id": "k-ea-e36",
+   "title": "勤怠の一覧からモード選択に戻る",
+   "keywords": [
+    "戻る",
+    "モード",
+    "モード選択",
+    "一覧",
+    "切り替え"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "一覧の左上の「＜」を押すと、モードを選ぶ画面に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "＜",
+       "box": {
+        "x": 17,
+        "y": 24,
+        "w": 20,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "モードを選ぶ画面に戻りました。"
+   }
+  },
+  {
+   "id": "k-ea-e37",
+   "title": "勤怠の一覧からポータルに戻る",
+   "keywords": [
+    "ポータル",
+    "戻る",
+    "業務ポータル",
+    "トップ",
+    "経費"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "経費の入力など、ほかの仕事をするときはポータルに戻ります。右上の「🏢 ポータル」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "🏢 ポータル",
+       "box": {
+        "x": 221.328125,
+        "y": 20,
+        "w": 83.671875,
+        "h": 26,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(191, 219, 254)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "統合業務ポータルに戻りました。"
+   }
+  },
+  {
+   "id": "k-ea-e38",
+   "title": "モード選択からポータルに戻る",
+   "keywords": [
+    "ポータル",
+    "戻る",
+    "業務ポータル",
+    "モード"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "モードを選ぶ画面の下にある「🏢 業務ポータルへ戻る」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "業務ポータルへ戻る",
+       "box": {
+        "x": 94.15625,
+        "y": 610,
+        "w": 125.671875,
+        "h": 16,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "統合業務ポータルに戻りました。"
+   }
+  },
+  {
+   "id": "k-ea-e39",
+   "title": "ポータルからログアウトする",
+   "keywords": [
+    "ログアウト",
+    "ポータル",
+    "終了",
+    "サインアウト"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "統合業務ポータルの一番下にある「🚪 ログアウト」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログアウト",
+       "box": {
+        "x": 216.5,
+        "y": 728.6875,
+        "w": 97.671875,
+        "h": 38,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(244, 63, 94)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログアウトしました。"
+   }
+  },
+  {
+   "id": "k-ea-to-approve",
+   "title": "承認作業のモードに切り替える",
+   "keywords": [
+    "承認作業",
+    "承認者モード",
+    "切り替え",
+    "モード"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "担当の社員の勤怠を承認するので「承認作業」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認作業",
+       "box": {
+        "x": 49,
+        "y": 510,
+        "w": 292,
+        "h": 76,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(79, 70, 229)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "担当の社員の一覧(承認者モード)が表示されました。"
+   }
+  },
+  {
+   "id": "k-ea-approve",
+   "title": "1日分を確認して承認する",
+   "keywords": [
+    "承認",
+    "確認",
+    "承認待ち",
+    "OK",
+    "許可"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "承認作業を行う社員の一覧です。「承認待ち」が付いている「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 110,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "青葉さんの勤怠です。「申」(申請中)が付いている9日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 49,
+        "y": 394,
+        "w": 324,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請の内容です(承認者は内容を変えられません)。内容が正しければ「承認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認",
+       "box": {
+        "x": 201,
+        "y": 780,
+        "w": 173,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "承認できました。9日の行が「承」になります。"
+   }
+  },
+  {
+   "id": "k-ea-reject",
+   "title": "申請を否認する",
+   "keywords": [
+    "否認",
+    "差戻し",
+    "差し戻し",
+    "却下",
+    "NG",
+    "間違い"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 110,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "9日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 49,
+        "y": 394,
+        "w": 324,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容に間違いがあるときは「否認」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "否認",
+       "box": {
+        "x": 16,
+        "y": 780,
+        "w": 173,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(239, 68, 68)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ],
+     "note": "否認すると社員の画面に「差戻し」と出て、社員が直して申請し直します。理由は本人や担当営業に伝えてください。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "否認しました。9日の行が「否」になります。"
+   }
+  },
+  {
+   "id": "k-ea-bulk",
+   "title": "まとめて承認する",
+   "keywords": [
+    "まとめて",
+    "一括",
+    "一括承認",
+    "複数",
+    "チェック",
+    "承認"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 110,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請中の日には左にチェック欄があります。7日・8日・9日のチェック欄を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "7日",
+       "box": {
+        "x": 17,
+        "y": 234,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "8日",
+       "box": {
+        "x": 17,
+        "y": 323,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 17,
+        "y": 412,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "下に出たボタン「3件をまとめて承認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "まとめて承認",
+       "box": {
+        "x": 16,
+        "y": 780,
+        "w": 358,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "3日分をまとめて承認できました。"
+   }
+  },
+  {
+   "id": "k-ea-monthend",
+   "title": "月末の確認(確定)をする",
+   "keywords": [
+    "月末",
+    "確定",
+    "締め",
+    "月次",
+    "確認",
+    "チェック",
+    "月末確認"
+   ],
+   "intro": "月が変わったら、前の月の勤怠に間違いがないかを確認して「確定」します。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「月末確認が未完了です」と出ています。「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 304.5,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "確認がまだの11月の勤怠が開きました。一番下の「上記の勤怠に間違いがないことを確認する」にチェックを入れましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確認のチェック",
+       "box": {
+        "x": 31,
+        "y": 714,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「確定」ボタンが出ました。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確定",
+       "box": {
+        "x": 31,
+        "y": 746,
+        "w": 328,
+        "h": 40,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(22, 163, 74)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "11月の勤怠を確定しました。「✓ 確定済み」と出ます。"
+   }
+  },
+  {
+   "id": "k-ea-pdf",
+   "title": "今月の勤怠をPDFで見る",
+   "keywords": [
+    "PDF",
+    "印刷",
+    "勤怠表",
+    "出力",
+    "ダウンロード",
+    "今月"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 110,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "勤怠の一番下にある「今月の勤怠PDF」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "今月の勤怠PDF",
+       "box": {
+        "x": 18,
+        "y": 641,
+        "w": 354,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(79, 70, 229)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "別のタブに今月の勤怠表が開きます。そこから印刷や保存ができます。"
+   }
+  },
+  {
+   "id": "k-ea-day-back",
+   "title": "1日分の画面から戻る",
+   "keywords": [
+    "戻る",
+    "一覧",
+    "カレンダー",
+    "閉じる"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 110,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "9日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 49,
+        "y": 394,
+        "w": 324,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "承認しないで戻るときは、左上の「戻る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "戻る",
+       "box": {
+        "x": 17,
+        "y": 18,
+        "w": 50,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "青葉さんの勤怠の一覧に戻りました。9日は申請中のままです。"
+   }
+  },
+  {
+   "id": "k-ea-emp-back",
+   "title": "社員の一覧に戻る",
+   "keywords": [
+    "戻る",
+    "社員一覧",
+    "一覧",
+    "別の社員"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 110,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "ほかの社員を見るときは、左上の「＜」を押して社員の一覧に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "＜",
+       "box": {
+        "x": 17,
+        "y": 24,
+        "w": 20,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(49, 46, 129)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "担当の社員の一覧に戻りました。"
+   }
+  },
+  {
+   "id": "k-ea-back",
+   "title": "モード選択に戻る",
+   "keywords": [
+    "戻る",
+    "モード",
+    "モード選択",
+    "切り替え"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "承認者モードの左上の「＜」を押すと、モードを選ぶ画面に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "戻る",
+       "box": {
+        "x": 17,
+        "y": 23,
+        "w": 20,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(49, 46, 129)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "モードを選ぶ画面に戻りました。"
+   }
+  }
+ ]
+}

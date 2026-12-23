@@ -1,0 +1,1350 @@
+{
+ "id": "kintai_approver",
+ "app": "勤怠",
+ "title": "勤怠アプリ 客先承認者",
+ "device": "mobile",
+ "chapters": [
+  {
+   "id": "k-apr-login",
+   "title": "ログイン画面操作",
+   "keywords": [
+    "ログイン",
+    "メールアドレス",
+    "パスワード",
+    "サインイン",
+    "入れない"
+   ],
+   "intro": "客先の承認者の方は、社員番号のかわりにメールアドレスでログインします。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "上の欄にメールアドレス「abc@de.co.jp」、パスワードの欄に「pass0000」を入力して、「ログイン」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "abc@de.co.jp",
+       "label": "メールアドレス",
+       "box": {
+        "x": 49,
+        "y": 358,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "pass0000",
+       "label": "パスワード",
+       "box": {
+        "x": 49,
+        "y": 448,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "ログイン",
+       "box": {
+        "x": 49,
+        "y": 514,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログインできました。担当の社員の一覧(承認者モード)が表示されます。"
+   }
+  },
+  {
+   "id": "k-apr-remember",
+   "title": "メールアドレスを記憶してログインする",
+   "keywords": [
+    "記憶",
+    "ID",
+    "メールアドレス",
+    "覚える",
+    "ログイン",
+    "毎回"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "上の欄の右上にある「IDを記憶」にチェックを入れましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "IDを記憶",
+       "box": {
+        "x": 282.171875,
+        "y": 331,
+        "w": 13,
+        "h": 14,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "メールアドレス「abc@de.co.jp」、パスワード「pass0000」を入力して、「ログイン」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "abc@de.co.jp",
+       "label": "メールアドレス",
+       "box": {
+        "x": 49,
+        "y": 358,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "fill",
+       "value": "pass0000",
+       "label": "パスワード",
+       "box": {
+        "x": 49,
+        "y": 448,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "ログイン",
+       "box": {
+        "x": 49,
+        "y": 514,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログインできました。次からはメールアドレスが入った状態でログイン画面が開きます。"
+   }
+  },
+  {
+   "id": "k-apr-forgot",
+   "title": "パスワードを忘れたとき",
+   "keywords": [
+    "パスワード",
+    "忘れた",
+    "再設定",
+    "リセット",
+    "ログインできない"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "ログイン画面の下にある「パスワードを忘れた場合」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "パスワードを忘れた場合",
+       "box": {
+        "x": 128.984375,
+        "y": 584,
+        "w": 132.015625,
+        "h": 16,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(156, 163, 175)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "メールアドレス「abc@de.co.jp」を入力して、「リセット申請を送る」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "abc@de.co.jp",
+       "label": "メールアドレス",
+       "box": {
+        "x": 49,
+        "y": 441,
+        "w": 292,
+        "h": 50,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "リセット申請を送る",
+       "box": {
+        "x": 49,
+        "y": 507,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(239, 68, 68)",
+         "radius": "8px",
+         "opacity": "0.5"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "メールに再設定用のリンクが送られました。「ログイン画面へ戻る」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログイン画面へ戻る",
+       "box": {
+        "x": 49,
+        "y": 548,
+        "w": 292,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(96, 165, 250)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "「ログインへ戻る」(左上)を押すと、送らずにログイン画面に戻れます。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "メールのリンクで新しいパスワードを決めたら、そのパスワードでログインします。"
+   }
+  },
+  {
+   "id": "k-apr-approve",
+   "title": "1日分を確認して承認する",
+   "keywords": [
+    "承認",
+    "確認",
+    "承認待ち",
+    "OK",
+    "許可"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "承認作業を行う社員の一覧です。「承認待ち」が付いている「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 192,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "青葉さんの勤怠です。「申」(申請中)が付いている9日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 49,
+        "y": 394,
+        "w": 324,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請の内容です(承認者は内容を変えられません)。内容が正しければ「承認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認",
+       "box": {
+        "x": 201,
+        "y": 780,
+        "w": 173,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "承認できました。9日の行が「承」になります。"
+   }
+  },
+  {
+   "id": "k-apr-reject",
+   "title": "申請を否認する",
+   "keywords": [
+    "否認",
+    "差戻し",
+    "差し戻し",
+    "却下",
+    "NG",
+    "間違い"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 192,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "9日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 49,
+        "y": 394,
+        "w": 324,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "内容に間違いがあるときは「否認」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "否認",
+       "box": {
+        "x": 16,
+        "y": 780,
+        "w": 173,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(239, 68, 68)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ],
+     "note": "否認すると社員の画面に「差戻し」と出て、社員が直して申請し直します。理由は本人や担当営業に伝えてください。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "否認しました。9日の行が「否」になります。"
+   }
+  },
+  {
+   "id": "k-apr-bulk",
+   "title": "まとめて承認する",
+   "keywords": [
+    "まとめて",
+    "一括",
+    "一括承認",
+    "複数",
+    "チェック",
+    "承認"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 192,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "申請中の日には左にチェック欄があります。7日・8日・9日のチェック欄を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "7日",
+       "box": {
+        "x": 17,
+        "y": 234,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "8日",
+       "box": {
+        "x": 17,
+        "y": 323,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      },
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 17,
+        "y": 412,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "下に出たボタン「3件をまとめて承認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "まとめて承認",
+       "box": {
+        "x": 16,
+        "y": 780,
+        "w": 358,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "3日分をまとめて承認できました。"
+   }
+  },
+  {
+   "id": "k-apr-monthend",
+   "title": "月末の確認(確定)をする",
+   "keywords": [
+    "月末",
+    "確定",
+    "締め",
+    "月次",
+    "確認",
+    "チェック",
+    "月末確認"
+   ],
+   "intro": "月が変わったら、前の月の勤怠に間違いがないかを確認して「確定」します。",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「月末確認が未完了です」と出ています。「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 386.5,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "確認がまだの11月の勤怠が開きました。一番下の「上記の勤怠に間違いがないことを確認する」にチェックを入れましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確認のチェック",
+       "box": {
+        "x": 31,
+        "y": 714,
+        "w": 20,
+        "h": 20,
+        "tag": "input",
+        "type": "checkbox",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「確定」ボタンが出ました。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確定",
+       "box": {
+        "x": 31,
+        "y": 746,
+        "w": 328,
+        "h": 40,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(22, 163, 74)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "11月の勤怠を確定しました。「✓ 確定済み」と出ます。"
+   }
+  },
+  {
+   "id": "k-apr-pdf",
+   "title": "今月の勤怠をPDFで見る",
+   "keywords": [
+    "PDF",
+    "印刷",
+    "勤怠表",
+    "出力",
+    "ダウンロード",
+    "今月"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 192,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "勤怠の一番下にある「今月の勤怠PDF」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "今月の勤怠PDF",
+       "box": {
+        "x": 18,
+        "y": 641,
+        "w": 354,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(79, 70, 229)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "別のタブに今月の勤怠表が開きます。そこから印刷や保存ができます。"
+   }
+  },
+  {
+   "id": "k-apr-day-back",
+   "title": "1日分の画面から戻る",
+   "keywords": [
+    "戻る",
+    "一覧",
+    "カレンダー",
+    "閉じる"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 192,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "9日の行を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "9日",
+       "box": {
+        "x": 49,
+        "y": 394,
+        "w": 324,
+        "h": 56,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 390,
+     "height": 844,
+     "say": "承認しないで戻るときは、左上の「戻る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "戻る",
+       "box": {
+        "x": 17,
+        "y": 18,
+        "w": 50,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(96, 165, 250)",
+         "fontSize": "14px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 390,
+    "height": 844,
+    "say": "青葉さんの勤怠の一覧に戻りました。9日は申請中のままです。"
+   }
+  },
+  {
+   "id": "k-apr-emp-back",
+   "title": "社員の一覧に戻る",
+   "keywords": [
+    "戻る",
+    "社員一覧",
+    "一覧",
+    "別の社員"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "「青葉 次郎」さんを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "青葉 次郎",
+       "box": {
+        "x": 17,
+        "y": 192,
+        "w": 356,
+        "h": 70,
+        "tag": "div",
+        "type": "",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(37, 72, 150)",
+         "radius": "12px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "ほかの社員を見るときは、左上の「＜」を押して社員の一覧に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "＜",
+       "box": {
+        "x": 17,
+        "y": 24,
+        "w": 20,
+        "h": 20,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(49, 46, 129)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "担当の社員の一覧に戻りました。"
+   }
+  },
+  {
+   "id": "k-apr-password",
+   "title": "パスワードを変更する",
+   "keywords": [
+    "パスワード",
+    "変更",
+    "鍵"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "右上の鍵のボタンを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "鍵",
+       "box": {
+        "x": 313,
+        "y": 16,
+        "w": 34,
+        "h": 34,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "8px",
+         "textAlign": "center",
+         "background": "rgba(0, 0, 0, 0.2)",
+         "radius": "4px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 390,
+     "height": 844,
+     "say": "新しいパスワード「hanako2026」を2回入力して、「変更を保存」を押しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "hanako2026",
+       "label": "新しいパスワード",
+       "box": {
+        "x": 41,
+        "y": 362,
+        "w": 308,
+        "h": 46,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "fill",
+       "value": "hanako2026",
+       "label": "確認用",
+       "box": {
+        "x": 41,
+        "y": 444,
+        "w": 308,
+        "h": 46,
+        "tag": "input",
+        "type": "password",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "16px",
+         "textAlign": "start",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       }
+      },
+      {
+       "type": "click",
+       "label": "変更を保存",
+       "box": {
+        "x": 41,
+        "y": 506,
+        "w": 308,
+        "h": 48,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "700",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(59, 130, 246)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": true
+       },
+       "dialogs": [
+        {
+         "type": "alert",
+         "message": "パスワードを変更しました"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 390,
+    "height": 844,
+    "say": "パスワードを変更できました。"
+   }
+  },
+  {
+   "id": "k-apr-logout",
+   "title": "ログアウトする",
+   "keywords": [
+    "ログアウト",
+    "終了",
+    "サインアウト"
+   ],
+   "intro": "",
+   "device": "mobile",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 390,
+     "height": 844,
+     "say": "右上の扉のマークのボタンを押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログアウト",
+       "box": {
+        "x": 355,
+        "y": 24,
+        "w": 18,
+        "h": 18,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(191, 219, 254)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "0px",
+         "textAlign": "center",
+         "background": "rgb(49, 46, 129)",
+         "radius": "0px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 390,
+    "height": 844,
+    "say": "ログアウトしました。"
+   }
+  }
+ ]
+}

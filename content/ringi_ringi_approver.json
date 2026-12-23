@@ -1,0 +1,1072 @@
+{
+ "id": "ringi_ringi_approver",
+ "app": "経費",
+ "title": "経費アプリ 内勤 稟議承認者",
+ "device": "pc",
+ "chapters": [
+  {
+   "id": "ringi_ringi_approver-open",
+   "title": "ポータルから承認待ち一覧を開く",
+   "keywords": [
+    "ポータル",
+    "承認",
+    "承認待ち",
+    "一覧",
+    "開く",
+    "PC"
+   ],
+   "intro": "承認はPCの画面で行います。経費・稟議管理を開いて、左のメニューの「承認」から始めます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "統合業務ポータルで「経費・稟議管理」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "経費・稟議管理",
+       "box": {
+        "x": 507.8125,
+        "y": 331.15625,
+        "w": 167.1875,
+        "h": 240.1875,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "24px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "16px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "左のメニューの「✅ 承認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認",
+       "box": {
+        "x": 14,
+        "y": 194,
+        "w": 102.5,
+        "h": 37,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(219, 234, 254)",
+         "fontSize": "11px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 64, 175)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「承認待ち一覧」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認待ち一覧",
+       "box": {
+        "x": 10,
+        "y": 295,
+        "w": 219,
+        "h": 39,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(0, 0, 0)",
+         "fontSize": "14px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "center",
+         "background": "rgba(59, 130, 246, 0.063)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "承認待ちの稟議が並んでいます。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-detail",
+   "title": "申請の中身を確かめる",
+   "keywords": [
+    "確認",
+    "中身",
+    "詳細",
+    "明細",
+    "領収書",
+    "開く"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "一覧の「承認待ち」の稟議の右にある「確認」を押して開きましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確認",
+       "box": {
+        "x": 1229.890625,
+        "y": 419,
+        "w": 52.484375,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "稟議の種別・件名・予算・内容を確かめます。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-approve",
+   "title": "承認する",
+   "keywords": [
+    "承認",
+    "OK",
+    "許可",
+    "承認する"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "内容を確かめて、問題がなければ下の「承認する」を押しましょう。コメントは空でもかまいません。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認する",
+       "box": {
+        "x": 1188.265625,
+        "y": 706,
+        "w": 116.734375,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この稟議を承認しますか？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "承認しました。申請者の一覧で「承認済み」になります。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-reject",
+   "title": "差戻しする",
+   "keywords": [
+    "差戻し",
+    "差し戻し",
+    "否認",
+    "却下",
+    "NG",
+    "修正依頼"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "直してほしいところがあるときは差戻しします。コメント欄に「金額を確認してください」と入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "金額を確認してください",
+       "label": "コメント",
+       "box": {
+        "x": 301,
+        "y": 609,
+        "w": 1004,
+        "h": 80,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「差戻し」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し",
+       "box": {
+        "x": 1072.78125,
+        "y": 706,
+        "w": 105.484375,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(244, 63, 94)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgba(244, 63, 94, 0.082)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この稟議を差戻しますか？"
+        }
+       ]
+      }
+     ],
+     "note": "差戻しのときはコメントが必須です。申請者の画面に理由が出ます。"
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "差戻しました。申請者が直して、もう一度申請します。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-filter",
+   "title": "承認待ち一覧を種類でしぼり込む",
+   "keywords": [
+    "しぼり込み",
+    "絞り込み",
+    "フィルター",
+    "種類",
+    "稟議のみ",
+    "差戻し済み",
+    "すべて"
+   ],
+   "intro": "一覧の上のボタンで、申請の種類や状態でしぼり込めます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「稟議のみ」を押すと、稟議だけが出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "稟議のみ",
+       "box": {
+        "x": 462.59375,
+        "y": 245,
+        "w": 86.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「差戻し済み」を押すと、自分が差戻した申請が出ます。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し済み",
+       "box": {
+        "x": 809.640625,
+        "y": 245,
+        "w": 99.015625,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「すべて」を押すと、全部の種類が出る状態に戻ります。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "すべて",
+       "box": {
+        "x": 276,
+        "y": 245,
+        "w": 71.578125,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "16px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "20px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "一覧のしぼり込みができました。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-search",
+   "title": "承認待ち一覧を検索する",
+   "keywords": [
+    "検索",
+    "探す",
+    "番号",
+    "申請者",
+    "件名",
+    "名前"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "一覧の上の検索の欄に、申請者の名前「長町」を入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "長町",
+       "label": "検索",
+       "box": {
+        "x": 276,
+        "y": 298,
+        "w": 400,
+        "h": 46,
+        "tag": "input",
+        "type": "text",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "14px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ],
+     "note": "番号や件名でも探せます。"
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "長町 一郎さんの申請だけが出ました。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-width",
+   "title": "画面の横幅を変える",
+   "keywords": [
+    "横幅",
+    "横長",
+    "標準",
+    "広く",
+    "見やすく",
+    "画面"
+   ],
+   "intro": "大きいモニターでは「横長」にすると、表を広く表示できます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "左下の「画面の横幅」の「横長」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "横長",
+       "box": {
+        "x": 121.5,
+        "y": 675,
+        "w": 97.5,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(219, 234, 254)",
+         "fontSize": "12px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "画面が横に広がりました。元に戻すときは「標準」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "標準",
+       "box": {
+        "x": 20,
+        "y": 675,
+        "w": 97.5,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(219, 234, 254)",
+         "fontSize": "12px",
+         "fontWeight": "700",
+         "paddingLeft": "4px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "画面の横幅を元に戻しました。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-back",
+   "title": "申請の画面から一覧に戻る",
+   "keywords": [
+    "一覧に戻る",
+    "戻る",
+    "一覧"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "承認も差戻しもしないで一覧に戻るときは、左上の「← 一覧に戻る」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "一覧に戻る",
+       "box": {
+        "x": 1201.21875,
+        "y": 28,
+        "w": 128.78125,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "承認待ち一覧に戻りました。申請は承認待ちのままです。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-logout",
+   "title": "ログアウトする",
+   "keywords": [
+    "ログアウト",
+    "終了",
+    "サインアウト"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "左下の「🚪 ログアウト」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "ログアウト",
+       "box": {
+        "x": 16,
+        "y": 755,
+        "w": 207,
+        "h": 33,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(244, 63, 94)",
+         "fontSize": "12px",
+         "fontWeight": "400",
+         "paddingLeft": "10px",
+         "textAlign": "center",
+         "background": "rgb(23, 37, 84)",
+         "radius": "6px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "ログアウトしました。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-report",
+   "title": "報告を承認する",
+   "keywords": [
+    "報告",
+    "報告書",
+    "報告承認",
+    "実績",
+    "承認"
+   ],
+   "intro": "承認した稟議の報告(実際にかかった金額)が出されると、「報告承認待ち」で一覧に出ます。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「報告承認待ち」の稟議の右の「確認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確認",
+       "box": {
+        "x": 1233.40625,
+        "y": 419,
+        "w": 52.484375,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "報告の内容(交通費・宿泊費・合計)を確かめて、下の「承認する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "承認する",
+       "box": {
+        "x": 1188.265625,
+        "y": 706,
+        "w": 116.734375,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この報告を承認しますか？"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "03.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "報告を承認しました。この稟議は完了です。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-reedit",
+   "title": "承認者が稟議の内容を直す",
+   "keywords": [
+    "再編集",
+    "修正",
+    "直す",
+    "承認者が直す",
+    "予算"
+   ],
+   "intro": "少しの間違いなら、差戻さずに承認者が直せます。件名は承認者は変えられません。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「✏️ 承認者として内容を再編集する」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "再編集",
+       "box": {
+        "x": 677.515625,
+        "y": 494,
+        "w": 250.953125,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(251, 191, 36)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgba(251, 191, 36, 0.082)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "承認者として稟議の内容を再編集しますか？\n\n編集後は「再申請する」で保存され、承認待ちに戻ります。\nあらためて承認してください。"
+        }
+       ]
+      }
+     ],
+     "note": "確認が出たら「OK」を押します。"
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "下に「稟議内容の再編集」が出ました。想定予算額を「40000」に直しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "40000",
+       "label": "想定予算額",
+       "box": {
+        "x": 301,
+        "y": 377,
+        "w": 494,
+        "h": 46,
+        "tag": "input",
+        "type": "number",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "一番下の「再申請する」を押して、直した内容を保存しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "再申請する",
+       "box": {
+        "x": 1194.6875,
+        "y": 705.5625,
+        "w": 110.3125,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この内容で再申請しますか？"
+        }
+       ]
+      }
+     ],
+     "note": "確認が出たら「OK」を押します。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "直した内容で保存しました。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-reedit-cancel",
+   "title": "稟議の再編集をやめる",
+   "keywords": [
+    "キャンセル",
+    "やめる",
+    "再編集",
+    "直さない"
+   ],
+   "intro": "",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "直さないときは、再編集の一番下の「キャンセル」を押します。押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "キャンセル",
+       "box": {
+        "x": 1072.375,
+        "y": 705.5625,
+        "w": 112.3125,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(59, 130, 246)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgb(37, 72, 150)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    }
+   ],
+   "final": {
+    "image": "02.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "再編集をやめました。"
+   }
+  },
+  {
+   "id": "ringi_ringi_approver-report-reject",
+   "title": "報告を差戻しする",
+   "keywords": [
+    "報告",
+    "報告書",
+    "差戻し",
+    "差し戻し",
+    "報告差戻し",
+    "修正依頼"
+   ],
+   "intro": "報告の内容(実際の金額や領収書)に直してほしいところがあるときは、報告を差戻しします。",
+   "device": "pc",
+   "pages": [
+    {
+     "image": "01.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「報告承認待ち」の稟議の右の「確認」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "確認",
+       "box": {
+        "x": 1233.40625,
+        "y": 419,
+        "w": 52.484375,
+        "h": 29,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(255, 255, 255)",
+         "fontSize": "12px",
+         "fontWeight": "600",
+         "paddingLeft": "14px",
+         "textAlign": "center",
+         "background": "rgb(30, 58, 138)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "02.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "コメント欄に「宿泊費の領収書を付けてください」と入力しましょう。",
+     "targets": [
+      {
+       "type": "fill",
+       "value": "宿泊費の領収書を付けてください",
+       "label": "コメント",
+       "box": {
+        "x": 301,
+        "y": 609,
+        "w": 1004,
+        "h": 80,
+        "tag": "textarea",
+        "type": "textarea",
+        "style": {
+         "color": "rgb(30, 41, 59)",
+         "fontSize": "16px",
+         "fontWeight": "400",
+         "paddingLeft": "12px",
+         "textAlign": "start",
+         "background": "rgb(240, 248, 255)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       }
+      }
+     ]
+    },
+    {
+     "image": "03.webp",
+     "width": 1366,
+     "height": 800,
+     "say": "「差戻し」を押しましょう。",
+     "targets": [
+      {
+       "type": "click",
+       "label": "差戻し",
+       "box": {
+        "x": 1072.78125,
+        "y": 706,
+        "w": 105.484375,
+        "h": 41,
+        "tag": "button",
+        "type": "submit",
+        "style": {
+         "color": "rgb(244, 63, 94)",
+         "fontSize": "13px",
+         "fontWeight": "600",
+         "paddingLeft": "22px",
+         "textAlign": "center",
+         "background": "rgba(244, 63, 94, 0.082)",
+         "radius": "8px",
+         "opacity": "1"
+        },
+        "fixed": false
+       },
+       "dialogs": [
+        {
+         "type": "confirm",
+         "message": "この報告を差戻しますか？"
+        }
+       ]
+      }
+     ],
+     "note": "差戻しのときはコメントが必須です。"
+    }
+   ],
+   "final": {
+    "image": "04.webp",
+    "width": 1366,
+    "height": 800,
+    "say": "報告を差戻しました。申請者が報告を直して、もう一度出します。"
+   }
+  }
+ ]
+}
