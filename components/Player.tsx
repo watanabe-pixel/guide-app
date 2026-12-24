@@ -127,7 +127,7 @@ export default function Player({ courseId, courseTitle, chapter, chapterNo, chap
         {/* 問題文 */}
         {!finished && page && (
           <section className="my-3 rounded-2xl bg-ink-800 border border-white/10 p-3.5 shadow-lg">
-            <p className="text-[15px] leading-relaxed font-bold border-l-4 border-gold-400 pl-2.5">{page.say}</p>
+            <p key={`${chapter.id}-${pageIdx}`} className="guide-hint-glow text-[15px] leading-relaxed font-bold border-l-4 border-gold-400 pl-2.5 rounded-r-lg py-1">{page.say}</p>
             {page.note && <p className="mt-2 text-xs leading-relaxed text-gray-200 bg-white/5 rounded-lg px-2.5 py-2">💡 {page.note}</p>}
           </section>
         )}

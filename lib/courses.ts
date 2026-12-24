@@ -3,9 +3,16 @@
 import fs from 'fs';
 import path from 'path';
 
-export type CourseMeta = { id: string; app: '勤怠' | '経費'; title: string; device: 'mobile' | 'pc' };
+// source と pick があるコースは「絞ったコース」: source のコースから pick の章だけを、この順で見せる(画像は source のものを使う)
+//   社員番号がまだ無い人(管理者が発行したリンクで入る人)が最初に覚える分。管理画面でコースとして付ける。勤怠から入った人には自動では付かない
+export type CourseMeta = { id: string; app: '勤怠' | '経費'; title: string; device: 'mobile' | 'pc'; source?: string; pick?: string[] };
 
 export const COURSES: CourseMeta[] = [
+  // ★2026-12-24: 社員番号がまだ無い人向け(全社員のメールのみの人 / 現場社員のメールのみの人。内勤は絞らない)。管理画面・一覧で一番上に出すため先頭に置く
+  { id: 'first_kintai', app: '勤怠', title: '最初に覚える勤怠', device: 'mobile', source: 'kintai_employee',
+    pick: ['k-emp-03', 'k-emp-04', 'k-emp-05', 'k-emp-06', 'k-emp-07', 'k-emp-08', 'k-emp-09', 'k-emp-10', 'k-emp-18'] },
+  { id: 'first_genba', app: '経費', title: '最初に覚える経費', device: 'mobile', source: 'ringi_genba',
+    pick: ['g-portal', 'g-new', 'g-commute', 'g-receipt', 'g-guide', 'g-trip'] },
   { id: 'kintai_employee', app: '勤怠', title: '社員勤怠', device: 'mobile' },
   { id: 'kintai_approver', app: '勤怠', title: '客先承認者', device: 'mobile' },
   { id: 'kintai_emp_approver', app: '勤怠', title: '社員兼承認者', device: 'mobile' },
@@ -32,11 +39,19 @@ export type CourseContent = { id: string; app: string; title: string; device: st
 const CONTENT_DIR = path.join(process.cwd(), 'content');
 
 export function loadCourse(id: string): CourseContent | null {
-  if (!COURSE_IDS.includes(id)) return null;
-  const p = path.join(CONTENT_DIR, `${id}.json`);
+  const meta = courseMeta(id);
+  if (!meta) return null;
+  const p = path.join(CONTENT_DIR, `${meta.source || id}.json`);
   if (!fs.existsSync(p)) return null;
-  return JSON.parse(fs.readFileSync(p, 'utf8'));
+  const c: CourseContent = JSON.parse(fs.readFileSync(p, 'utf8'));
+  if (!meta.source || !meta.pick) return c;
+  // 絞ったコース: pick の章だけ、pick の順で(見つからない章は飛ばす)
+  const chapters = meta.pick.map((cid) => c.chapters.find((ch) => ch.id === cid)).filter((ch): ch is Chapter => !!ch);
+  return { ...c, id: meta.id, title: meta.title, chapters };
 }
+
+// 画像の置き場所のコース(絞ったコースは元のコース)
+export const imageCourseDir = (id: string) => courseMeta(id)?.source || id;
 
 // 一覧と検索に使う軽い形(画像や当たり枠は持たない)
 export type ChapterSummary = { course: string; id: string; no: number; title: string; keywords: string[] };

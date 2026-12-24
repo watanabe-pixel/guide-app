@@ -12,7 +12,8 @@ const KINTAI_URL = process.env.NEXT_PUBLIC_KINTAI_URL || 'https://kintai.on-s.co
 
 export default function Home({ name, admin, groups, initialCourse, fromKintai }: { name: string; admin: boolean; groups: Group[]; initialCourse: string; fromKintai: boolean }) {
   const [q, setQ] = useState('');
-  const [open, setOpen] = useState(initialCourse || groups.find((g) => g.chapters.length)?.course.id || '');
+  // ★2026-12-24: コースは閉じた状態で開く(章の画面から「一覧」で戻ってきたときだけ、そのコースを開いておく)
+  const [open, setOpen] = useState(initialCourse || '');
   const hits = useMemo(() => {
     const pq = parseQuery(q);
     if (!pq.tokens.length) return [];

@@ -4,3 +4,11 @@
 
 html, body { background: #0b1220; color: #fff; -webkit-tap-highlight-color: transparent; }
 body { font-family: 'Noto Sans JP', 'Hiragino Sans', 'Yu Gothic', 'Meiryo', sans-serif; }
+
+/* ★2026-12-24: 章の画面の上に出る操作のヒント(page.say)をゆっくり光らせる。金色の背景がふわっと明るくなって戻る(1回 3 秒) */
+@keyframes guide-hint-glow {
+  0%, 100% { background-color: rgba(251, 191, 36, 0); box-shadow: 0 0 0 rgba(251, 191, 36, 0); }
+  50% { background-color: rgba(251, 191, 36, 0.16); box-shadow: 0 0 14px rgba(251, 191, 36, 0.35); }
+}
+.guide-hint-glow { animation: guide-hint-glow 3s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .guide-hint-glow { animation: none; background-color: rgba(251, 191, 36, 0.12); } }
