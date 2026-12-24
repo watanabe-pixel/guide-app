@@ -1,24 +1,22 @@
 'use client';
-// 章の一覧と逆引き検索(章のタイトルと関連ワードの部分一致。本人の権限のあるコースだけ)
+// 章の一覧と逆引き検索(章のタイトルと関連ワードの部分一致。表記ゆれ・言いかえは lib/search.ts でそろえる。本人の権限のあるコースだけ)
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import type { CourseMeta, ChapterSummary } from '@/lib/courses';
+import { parseQuery, matchItem } from '@/lib/search';
 
 type Group = { course: CourseMeta; chapters: ChapterSummary[] };
-
-const norm = (s: string) => String(s || '').replace(/[！-～]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
-  .replace(/[ァ-ン]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0x60)).toLowerCase().replace(/\s+/g, '');
 
 export default function Home({ name, admin, groups, initialCourse }: { name: string; admin: boolean; groups: Group[]; initialCourse: string }) {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState(initialCourse || groups.find((g) => g.chapters.length)?.course.id || '');
   const hits = useMemo(() => {
-    const k = norm(q);
-    if (!k) return [];
+    const pq = parseQuery(q);
+    if (!pq.tokens.length) return [];
     const out: { g: Group; ch: ChapterSummary; by: string }[] = [];
     for (const g of groups) for (const ch of g.chapters) {
-      if (norm(ch.title).includes(k)) out.push({ g, ch, by: '' });
-      else { const kw = ch.keywords.find((w) => norm(w).includes(k) || k.includes(norm(w))); if (kw) out.push({ g, ch, by: kw }); }
+      const m = matchItem({ title: ch.title, keywords: ch.keywords }, pq);
+      if (m) out.push({ g, ch, by: m.by });
     }
     return out;
   }, [q, groups]);
