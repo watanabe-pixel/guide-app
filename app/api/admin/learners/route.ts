@@ -22,12 +22,15 @@ export async function POST(req: Request) {
   const email = String(b.email || '').trim().toLowerCase();
   const courses = Array.isArray(b.courses) ? b.courses.filter((c: string) => COURSE_IDS.includes(c)) : [];
   const days = b.access_days === null ? null : Number(b.access_days);
+  // 社員番号(任意)。入れておくと、この人が後で勤怠から入ったときに同じ行にまとまる
+  const employee_id = String(b.employee_id || '').trim() || null;
   if (!name) return NextResponse.json({ error: '名前を入力してください' }, { status: 400 });
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return NextResponse.json({ error: 'メールアドレスの形が正しくありません' }, { status: 400 });
   if (days !== null && !(Number.isInteger(days) && days >= 1 && days <= 3650)) return NextResponse.json({ error: '日数は1〜3650で入力してください' }, { status: 400 });
 
   const admin = supabaseAdmin();
-  const row: any = { name, email, courses, access_days: days, updated_at: new Date().toISOString() };
+  const row: any = { name, email, employee_id, courses, access_days: days, updated_at: new Date().toISOString() };
+  const dupMsg = (m: string) => /employee_id/.test(m) ? 'この社員番号はもう登録されています' : /duplicate/.test(m) ? 'このメールアドレスはもう登録されています' : m;
   if (b.id) {
     // 変更: 日数を変えたら、リンク発行済みの人は発行時点から数え直す(期限なしにしたら期限を外す)
     const { data: old } = await admin.from('guide_learners').select('email, link_issued_at').eq('id', b.id).maybeSingle();
@@ -35,7 +38,7 @@ export async function POST(req: Request) {
     if (old.email !== email) return NextResponse.json({ error: 'メールアドレスは変えられません(別の人として登録してください)' }, { status: 400 });
     row.access_until = days === null ? null : old.link_issued_at ? new Date(new Date(old.link_issued_at).getTime() + days * 86400000).toISOString() : null;
     const { error } = await admin.from('guide_learners').update(row).eq('id', b.id);
-    if (error) return NextResponse.json({ error: error.message }, { status: 500 });
+    if (error) return NextResponse.json({ error: dupMsg(error.message) }, { status: /duplicate/.test(error.message) ? 400 : 500 });
     return NextResponse.json({ ok: true });
   }
   // 新規: ログイン用のユーザーも作る(すでにあればそのまま使う)
@@ -43,7 +46,7 @@ export async function POST(req: Request) {
   if (cErr && !/already|registered|exists/i.test(cErr.message)) return NextResponse.json({ error: cErr.message }, { status: 500 });
   row.auth_user_id = cu?.user?.id || (await findAuthUserId(email));
   const { error } = await admin.from('guide_learners').insert(row);
-  if (error) return NextResponse.json({ error: /duplicate/.test(error.message) ? 'このメールアドレスはもう登録されています' : error.message }, { status: 400 });
+  if (error) return NextResponse.json({ error: dupMsg(error.message) }, { status: 400 });
   return NextResponse.json({ ok: true });
 }
 
