@@ -1,5 +1,5 @@
 import { redirect } from 'next/navigation';
-import { currentAccess } from '@/lib/access';
+import { currentAccess, ssoActive } from '@/lib/access';
 import { summaries } from '@/lib/courses';
 import Home from '@/components/Home';
 
@@ -10,5 +10,7 @@ export default async function Page({ searchParams }: { searchParams: { course?: 
   if (!acc.email) redirect('/login');
   if (acc.expired) redirect('/login?e=expired');
   const groups = summaries(acc.courses);
-  return <Home name={acc.learner?.name || (acc.admin ? '管理者' : '')} admin={acc.admin} groups={groups} initialCourse={searchParams.course || ''} />;
+  // 勤怠から入った人(勤怠から入った期間の中)だけ「統合ポータルへ戻る」を出す。リンクで入った新人・/admin/login の管理者には出さない
+  const fromKintai = !!acc.learner && ssoActive(acc.learner);
+  return <Home name={acc.learner?.name || (acc.admin ? '管理者' : '')} admin={acc.admin} groups={groups} initialCourse={searchParams.course || ''} fromKintai={fromKintai} />;
 }

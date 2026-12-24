@@ -7,7 +7,10 @@ import { parseQuery, matchItem } from '@/lib/search';
 
 type Group = { course: CourseMeta; chapters: ChapterSummary[] };
 
-export default function Home({ name, admin, groups, initialCourse }: { name: string; admin: boolean; groups: Group[]; initialCourse: string }) {
+// 勤怠アプリ。開くと、同じタブで最後に見ていた画面(社員は統合ポータル、客先承認者は承認者モード)に戻る(勤怠の sessionStorage の kintai_view)
+const KINTAI_URL = process.env.NEXT_PUBLIC_KINTAI_URL || 'https://kintai.on-s.co.jp/';
+
+export default function Home({ name, admin, groups, initialCourse, fromKintai }: { name: string; admin: boolean; groups: Group[]; initialCourse: string; fromKintai: boolean }) {
   const [q, setQ] = useState('');
   const [open, setOpen] = useState(initialCourse || groups.find((g) => g.chapters.length)?.course.id || '');
   const hits = useMemo(() => {
@@ -26,11 +29,13 @@ export default function Home({ name, admin, groups, initialCourse }: { name: str
       <header className="bg-ink-900 border-b border-white/10">
         <div className="max-w-2xl mx-auto px-4 py-4 flex items-center gap-3">
           <div className="w-10 h-10 rounded-xl bg-gold-400 text-ink-950 flex items-center justify-center font-black">G</div>
-          <div className="flex-1">
+          <div className="flex-1 min-w-0">
             <p className="text-[11px] text-gold-400 font-bold tracking-widest">株式会社オンサイト</p>
-            <h1 className="text-lg font-bold">勤怠・経費アプリ 操作ガイド</h1>
+            <h1 className="text-base sm:text-lg font-bold leading-snug"><span className="whitespace-nowrap">勤怠・経費アプリ</span><br className="sm:hidden" /><span className="hidden sm:inline"> </span><span className="whitespace-nowrap">操作ガイド</span></h1>
           </div>
-          {admin && <Link href="/admin" className="text-xs bg-white/10 rounded-lg px-3 py-1.5">管理</Link>}
+          {admin && <Link href="/admin" className="shrink-0 text-xs bg-white/10 rounded-lg px-3 py-1.5">管理</Link>}
+          {/* ★2026-12-24: 勤怠から入った人だけ。目立つように赤 */}
+          {fromKintai && <a href={KINTAI_URL} className="shrink-0 text-xs font-bold text-white bg-red-600 hover:bg-red-500 rounded-lg px-2.5 py-1.5 text-center leading-tight">統合ポータル<br className="sm:hidden" />へ戻る</a>}
         </div>
       </header>
 

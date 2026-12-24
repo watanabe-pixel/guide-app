@@ -6,7 +6,7 @@ import path from 'path';
 export type CourseMeta = { id: string; app: '勤怠' | '経費'; title: string; device: 'mobile' | 'pc' };
 
 export const COURSES: CourseMeta[] = [
-  { id: 'kintai_employee', app: '勤怠', title: '社員', device: 'mobile' },
+  { id: 'kintai_employee', app: '勤怠', title: '社員勤怠', device: 'mobile' },
   { id: 'kintai_approver', app: '勤怠', title: '客先承認者', device: 'mobile' },
   { id: 'kintai_emp_approver', app: '勤怠', title: '社員兼承認者', device: 'mobile' },
   { id: 'ringi_genba', app: '経費', title: '現場社員経費', device: 'mobile' },
