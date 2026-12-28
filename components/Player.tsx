@@ -22,6 +22,34 @@ const describe = (t: Target) => {
   return `${name}を押します`;
 };
 
+
+// 色の文字列(rgb(…) / #rrggbb / #rgb)→ [r,g,b]。読めなければ null
+function parseColor(c?: string): [number, number, number] | null {
+  if (!c) return null;
+  const m = /^rgba?\(\s*(\d+)[,\s]+(\d+)[,\s]+(\d+)/i.exec(c);
+  if (m) return [+m[1], +m[2], +m[3]];
+  const h = /^#([0-9a-f]{3}|[0-9a-f]{6})$/i.exec(c.trim());
+  if (!h) return null;
+  const x = h[1].length === 3 ? h[1].split('').map((d) => d + d).join('') : h[1];
+  return [parseInt(x.slice(0, 2), 16), parseInt(x.slice(2, 4), 16), parseInt(x.slice(4, 6), 16)];
+}
+const luminance = ([r, g, b]: [number, number, number]) => {
+  const f = (v: number) => { const s = v / 255; return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4); };
+  return 0.2126 * f(r) + 0.7152 * f(g) + 0.0722 * f(b);
+};
+export const contrast = (a: [number, number, number], b: [number, number, number]) => {
+  const [l1, l2] = [luminance(a), luminance(b)].sort((x, y) => y - x);
+  return (l1 + 0.05) / (l2 + 0.05);
+};
+// 背景の上で読める文字色。元の色の差が足りなければ、濃い紺(#1e293b)と白のうち差が大きいほう
+export function readableColor(color: string | undefined, background: string): string {
+  const bg = parseColor(background) || [30, 58, 138];
+  const fg = parseColor(color);
+  if (fg && contrast(fg, bg) >= 4.5) return color as string;
+  const dark: [number, number, number] = [30, 41, 59];
+  return contrast(dark, bg) >= contrast([255, 255, 255], bg) ? '#1e293b' : '#fff';
+}
+
 export default function Player({ courseId, courseTitle, chapter, chapterNo, chapterCount, next, prev }: Props) {
   const [pageIdx, setPageIdx] = useState(0);
   const [values, setValues] = useState<Record<number, string>>({});
@@ -105,6 +133,12 @@ export default function Player({ courseId, courseTitle, chapter, chapterNo, chap
 
   const box = (t: Target) => ({ left: t.box.x * scale, top: t.box.y * scale, width: t.box.w * scale, height: t.box.h * scale });
   const fontPx = (t: Target) => Math.max(11, parseFloat(t.box.style?.fontSize || '16') * scale);
+  // ★2026-12-28: 入力欄・選択欄の文字色。元アプリの文字色(box.style.color)を使う(前は白に固定していて、明るい欄で文字が見えなかった)
+  //   元の色でも背景との差が小さい(コントラスト比 4.5 未満。例: 未選択の灰色)ときは、背景に合わせて濃い紺か白にする
+  const inputColors = (t: Target) => {
+    const bg = t.box.style?.background || '#1e3a8a';
+    return { background: bg, color: readableColor(t.box.style?.color, bg) };
+  };
 
   const isPc = chapter.device === 'pc';
 
@@ -146,7 +180,7 @@ export default function Player({ courseId, courseTitle, chapter, chapterNo, chap
             const common = { position: 'absolute' as const, ...st };
             if (t.type === 'fill') {
               const inputType = t.box.tag === 'textarea' ? 'textarea' : ['password', 'time', 'date', 'email', 'number'].includes(t.box.type) ? t.box.type : 'text';
-              const style = { ...common, fontSize: fontPx(t), background: t.box.style?.background || '#1e3a8a', color: '#fff',
+              const style = { ...common, fontSize: fontPx(t), ...inputColors(t),
                 borderRadius: parseFloat(t.box.style?.radius || '6') * scale, paddingLeft: parseFloat(t.box.style?.paddingLeft || '8') * scale,
                 fontWeight: t.box.style?.fontWeight as any };
               return (
@@ -164,7 +198,7 @@ export default function Player({ courseId, courseTitle, chapter, chapterNo, chap
             if (t.type === 'select') {
               return (
                 <div key={i}>
-                  <select style={{ ...common, fontSize: fontPx(t), background: t.box.style?.background || '#1e3a8a', color: '#fff',
+                  <select style={{ ...common, fontSize: fontPx(t), ...inputColors(t),
                     paddingLeft: parseFloat(t.box.style?.paddingLeft || '8') * scale, borderRadius: parseFloat(t.box.style?.radius || '6') * scale }}
                     value={values[i] ?? (t.box.options?.[0]?.value ?? '')} onChange={(e) => onSelect(i, e.target.value)}
                     className={`outline-none border-2 ${done[i] ? 'border-emerald-400' : 'border-transparent'}`}>
