@@ -28,8 +28,8 @@ chapter('cm-pass', '定期券を領収書で入力する', ['定期', '定期券
         seed='commute', prelude=TO_NEW, ocr=[dict(date='2026/12/01', vendor='サンプル鉄道', amount=9800, items='定期券')],
         pages=[dict(say='下の「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書を撮る」を押しましょう。', note=PHOTO_NOTE, targets=[upload(TAKE_PHOTO, label='領収書を撮る', wait=3000)]),
-               dict(say='日付と金額が入りました。交通手段で「定期券」を選び、出発地「長町駅」、到着地「仙台駅」と入力しましょう。',
-                    targets=[select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町駅', label='出発地'), fill(C_TO, '仙台駅', label='到着地')]),
+               dict(say='日付と金額が入りました。交通手段で「定期券」を選び、出発地「長町」、到着地「仙台」と入力しましょう。',
+                    targets=[select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町', label='出発地'), fill(C_TO, '仙台', label='到着地')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='定期券の代金が入りました。')
 
@@ -37,14 +37,14 @@ chapter('cm-bus', '領収書なしで入力する(バス)', ['領収書なし', 
         seed='commute', prelude=TO_NEW,
         pages=[dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付「2026-12-07」、金額「230」、交通手段「バス」、出発地「自宅」、到着地「長町駅」を入力しましょう。',
+               dict(say='日付「2026-12-07」、金額「230」、交通手段「バス」、出発地「自宅」、到着地「長町」を入力しましょう。',
                     targets=[fill(DATE, '2026-12-07', label='日付'), fill(AMOUNT, '230', label='金額'), select(C_TRANS, 'バス', label='交通手段'),
-                             fill(C_FROM, '自宅', label='出発地'), fill(C_TO, '長町駅', label='到着地')]),
+                             fill(C_FROM, '自宅', label='出発地'), fill(C_TO, '長町', label='到着地')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='バス代が入りました。')
 
 BUS = [click(ADD, wait=800), click(NO_RECEIPT, wait=800), fill(DATE, '2026-12-07'), fill(AMOUNT, '230'), select(C_TRANS, 'バス'),
-       fill(C_FROM, '自宅'), fill(C_TO, '長町駅'), click(ADD_CLOSE, wait=1800)]
+       fill(C_FROM, '自宅'), fill(C_TO, '長町'), click(ADD_CLOSE, wait=1800)]
 chapter('cm-submit', '通勤費を申請する', ['申請', '提出', '送る', '承認'],
         seed='commute', prelude=TO_NEW + BUS, settle=4500,
         pages=[dict(say='明細を確かめて、下の「申請する」を押しましょう。', targets=[click(SUBMIT_BAR, label='申請する', wait=800)]),
@@ -106,13 +106,13 @@ chapter('cm-continue', '続けて何件も入力する', ['続けて追加', '�
         seed='commute', prelude=TO_NEW,
         pages=[dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='行きの分です。日付「2026-12-07」、金額「230」、交通手段「バス」、出発地「自宅」、到着地「長町駅」を入力して、「続けて追加」を押しましょう。',
+               dict(say='行きの分です。日付「2026-12-07」、金額「230」、交通手段「バス」、出発地「自宅」、到着地「長町」を入力して、「続けて追加」を押しましょう。',
                     targets=[fill(DATE, '2026-12-07', label='日付'), fill(AMOUNT, '230', label='金額'), select(C_TRANS, 'バス', label='交通手段'),
-                             fill(C_FROM, '自宅', label='出発地'), fill(C_TO, '長町駅', label='到着地'), click(CONTINUE, label='続けて追加', wait=1200)]),
+                             fill(C_FROM, '自宅', label='出発地'), fill(C_TO, '長町', label='到着地'), click(CONTINUE, label='続けて追加', wait=1200)]),
                dict(say='シートは開いたままです。「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='帰りの分です。日付「2026-12-07」、金額「230」、交通手段「バス」、出発地「長町駅」、到着地「自宅」を入力して、「追加して閉じる」を押しましょう。',
+               dict(say='帰りの分です。日付「2026-12-07」、金額「230」、交通手段「バス」、出発地「長町」、到着地「自宅」を入力して、「追加して閉じる」を押しましょう。',
                     targets=[fill(DATE, '2026-12-07', label='日付'), fill(AMOUNT, '230', label='金額'), select(C_TRANS, 'バス', label='交通手段'),
-                             fill(C_FROM, '長町駅', label='出発地'), fill(C_TO, '自宅', label='到着地'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
+                             fill(C_FROM, '長町', label='出発地'), fill(C_TO, '自宅', label='到着地'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='2件続けて入力できました。')
 
 chapter('cm-dayadd', '同じ日の明細を続けて入れる', ['この日に続けて追加', '同じ日', '続けて', '帰り'],
@@ -120,8 +120,8 @@ chapter('cm-dayadd', '同じ日の明細を続けて入れる', ['この日に�
         pages=[dict(say='12月7日の明細の下にある「＋ この日に続けて追加」を押しましょう。',
                     targets=[click(vis('button.gnu-add', 0), label='＋ この日に続けて追加', wait=800)]),
                dict(say='「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付は入っています。帰りの分の金額「230」、交通手段「バス」、出発地「長町駅」、到着地「自宅」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[fill(AMOUNT, '230', label='金額'), select(C_TRANS, 'バス', label='交通手段'), fill(C_FROM, '長町駅', label='出発地'),
+               dict(say='日付は入っています。帰りの分の金額「230」、交通手段「バス」、出発地「長町」、到着地「自宅」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[fill(AMOUNT, '230', label='金額'), select(C_TRANS, 'バス', label='交通手段'), fill(C_FROM, '長町', label='出発地'),
                              fill(C_TO, '自宅', label='到着地'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='同じ日の明細が増えました。')
 
@@ -136,8 +136,8 @@ chapter('cm-file', '保存してある写真・PDFの領収書を使う', ['写�
         pages=[dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='スマホに入っている写真やPDFの領収書を使うときは「📁 写真・PDFから選ぶ」を押します。押しましょう。',
                     note='体験では、写真を選んだことにして進みます。', targets=[upload_file(FILE_PICK, label='写真・PDFから選ぶ', wait=3000)]),
-               dict(say='交通手段「定期券」、出発地「長町駅」、到着地「仙台駅」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町駅', label='出発地'), fill(C_TO, '仙台駅', label='到着地'),
+               dict(say='交通手段「定期券」、出発地「長町」、到着地「仙台」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町', label='出発地'), fill(C_TO, '仙台', label='到着地'),
                              click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='写真から選んだ領収書で明細が入りました。')
 
@@ -149,9 +149,9 @@ chapter('cm-ocrfix', '読み取った内容を直す', ['読み取り', 'OCR', '
                     targets=[click(sel('.gnu-sheet button:has-text("読み取り内容を直す")'), label='読み取り内容を直す', wait=800)]),
                dict(say='金額(円)を「9890」に直して、「確定して保存」を押しましょう。', note='直さずに閉じるときは「キャンセル」を押します。',
                     targets=[fill(RN_AMOUNT, '9890', label='金額(円)'), click(btn_has('確定して保存'), label='確定して保存', wait=1800)]),
-               dict(say='下の金額の欄も「9890」に直し、交通手段「定期券」、出発地「長町駅」、到着地「仙台駅」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[fill(AMOUNT, '9890', label='金額'), select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町駅', label='出発地'),
-                             fill(C_TO, '仙台駅', label='到着地'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
+               dict(say='下の金額の欄も「9890」に直し、交通手段「定期券」、出発地「長町」、到着地「仙台」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[fill(AMOUNT, '9890', label='金額'), select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町', label='出発地'),
+                             fill(C_TO, '仙台', label='到着地'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='読み取った内容を直して、明細を入れました。')
 
 chapter('cm-unlink', '紐づけた領収書を取り替える', ['別の領収書', '取り替え', '間違えた', '撮り直し', '領収書', '削除'],
@@ -172,8 +172,8 @@ chapter('cm-attach', '領収書なしで入れたあとで領収書を付ける'
                dict(say='入力の途中で、定期券の領収書があったことに気づきました。「📷 領収書を付ける」を押しましょう。',
                     targets=[click(sel('.gnu-sheet button:has-text("領収書を付ける")'), label='領収書を付ける', wait=800)]),
                dict(say='「領収書を撮る」を押しましょう。', note=PHOTO_NOTE, targets=[upload(TAKE_PHOTO, label='領収書を撮る', wait=3000)]),
-               dict(say='交通手段「定期券」、出発地「長町駅」、到着地「仙台駅」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町駅', label='出発地'), fill(C_TO, '仙台駅', label='到着地'),
+               dict(say='交通手段「定期券」、出発地「長町」、到着地「仙台」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[select(C_TRANS, '定期券', label='交通手段'), fill(C_FROM, '長町', label='出発地'), fill(C_TO, '仙台', label='到着地'),
                              click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='領収書つきの明細が入りました。')
 

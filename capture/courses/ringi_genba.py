@@ -63,9 +63,9 @@ chapter('g-noreceipt', '領収書なしで入力する(電車・バス)', ['領�
         pages=[dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='電車やバスで領収書が無いときは「領収書なしで入力」を押します。押しましょう。',
                     targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付「2026-12-09」、金額「420」、交通手段「電車」、出発地「仙台駅」、到着地「長町駅」を入力しましょう。',
+               dict(say='日付「2026-12-09」、金額「420」、交通手段「電車」、出発地「仙台」、到着地「長町」を入力しましょう。',
                     targets=[fill(DATE, '2026-12-09', label='日付'), fill(AMOUNT, '420', label='金額'), select(TRANSPORT, '電車', label='交通手段'),
-                             fill(FROM, '仙台駅', label='出発地'), fill(TO, '長町駅', label='到着地')]),
+                             fill(FROM, '仙台', label='出発地'), fill(TO, '長町', label='到着地')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='領収書なしの明細が入りました。')
 
@@ -179,8 +179,8 @@ chapter('g-commute-other', '通勤費(車以外)を領収書で入力する', ['
         pages=[dict(say='上の種類から「通勤費(車以外)」を押しましょう。', targets=[click(tab('通勤費(車以外)'), label='通勤費(車以外)', wait=600)]),
                dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書を撮る」を押しましょう。', note=PHOTO_NOTE, targets=[upload(TAKE_PHOTO, label='領収書を撮る', wait=3000)]),
-               dict(say='日付と金額(¥9,800)が入りました。交通手段で「定期券」を選び、出発地「長町駅」、到着地「仙台駅」と入力しましょう。',
-                    targets=[select(TRANSPORT, '定期券', label='交通手段'), fill(FROM, '長町駅', label='出発地'), fill(TO, '仙台駅', label='到着地')]),
+               dict(say='日付と金額(¥9,800)が入りました。交通手段で「定期券」を選び、出発地「長町」、到着地「仙台」と入力しましょう。',
+                    targets=[select(TRANSPORT, '定期券', label='交通手段'), fill(FROM, '長町', label='出発地'), fill(TO, '仙台', label='到着地')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='通勤費(車以外)の明細が入りました。')
 
@@ -189,10 +189,10 @@ chapter('g-homevisit', '帰省費を入力する', ['帰省', '帰省費', '新�
         pages=[dict(say='上の種類から「帰省費」を押しましょう。', targets=[click(tab('帰省費'), label='帰省費', wait=600)]),
                dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='きっぷの領収書が無いので「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付「2026-12-05」、金額「11410」、交通手段「新幹線」、出発地「仙台駅」、到着地「東京駅」を入力しましょう。',
+               dict(say='日付「2026-12-05」、金額「11410」、交通手段「新幹線」、出発地「仙台」、到着地「東京」を入力しましょう。',
                     note='新幹線などは片道ずつ入力します。',
                     targets=[fill(DATE, '2026-12-05', label='日付'), fill(AMOUNT, '11410', label='金額'), select(TRANSPORT, '新幹線', label='交通手段'),
-                             fill(FROM, '仙台駅', label='出発地'), fill(TO, '東京駅', label='到着地')]),
+                             fill(FROM, '仙台', label='出発地'), fill(TO, '東京', label='到着地')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='帰省費の明細が入りました。')
 
@@ -201,9 +201,9 @@ chapter('g-trip', '出張費を入力する', ['出張', '出張費', '業確', 
         pages=[dict(say='上の種類から「出張費」を押しましょう。', targets=[click(tab('出張費'), label='出張費', wait=600)]),
                dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付「2026-12-07」、金額「1980」、交通手段「電車」、出発地「仙台駅」、到着地「石巻駅」を入力しましょう。',
+               dict(say='日付「2026-12-07」、金額「1980」、交通手段「電車」、出発地「仙台」、到着地「石巻」を入力しましょう。',
                     targets=[fill(DATE, '2026-12-07', label='日付'), fill(AMOUNT, '1980', label='金額'), select(TRANSPORT, '電車', label='交通手段'),
-                             fill(FROM, '仙台駅', label='出発地'), fill(TO, '石巻駅', label='到着地')]),
+                             fill(FROM, '仙台', label='出発地'), fill(TO, '石巻', label='到着地')]),
                dict(say='内容で「乗込」を選んで、「追加して閉じる」を押しましょう。',
                     targets=[select(CONTENT, '乗込', label='内容'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='出張費の明細が入りました。')

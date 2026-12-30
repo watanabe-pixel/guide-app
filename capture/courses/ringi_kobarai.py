@@ -34,8 +34,8 @@ chapter('kb-taxi', '領収書を撮って旅費交通費を入力する', ['旅�
         prelude=TO_READY, ocr=[dict(date='2026/12/04', vendor='サンプル交通', amount=1580, items='旅費交通費')],
         pages=[dict(say='「旅費交通費」が選ばれています。下の「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書を撮る」を押しましょう。', note=PHOTO_NOTE, targets=[upload(TAKE_PHOTO, label='領収書を撮る', wait=3000)]),
-               dict(say='日付と金額が自動で入りました。交通手段で「タクシー」を選び、訪問先に「本社→B社」と入力しましょう。',
-                    targets=[select(METHOD, 'タクシー', label='交通手段'), fill(DEST, '本社→B社', label='訪問先')]),
+               dict(say='日付と金額が自動で入りました。交通手段で「タクシー」を選び、訪問先に「B社」と入力しましょう。',
+                    targets=[select(METHOD, 'タクシー', label='交通手段'), fill(DEST, 'B社', label='訪問先')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='タクシー代が入りました。')
 
@@ -43,9 +43,9 @@ chapter('kb-train', '領収書なしで入力する(電車)', ['領収書なし'
         prelude=TO_READY,
         pages=[dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付「2026-12-03」、金額「360」、交通手段「電車」、訪問先「仙台駅→長町駅」を入力しましょう。',
+               dict(say='日付「2026-12-03」、金額「360」、交通手段「電車」、訪問先「A社」を入力しましょう。',
                     targets=[fill(DATE, '2026-12-03', label='日付'), fill(AMOUNT, '360', label='金額'), select(METHOD, '電車', label='交通手段'),
-                             fill(DEST, '仙台駅→長町駅', label='訪問先')]),
+                             fill(DEST, 'A社', label='訪問先')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='電車代が入りました。')
 
@@ -72,7 +72,7 @@ chapter('kb-car', '自家用車を入力する(メーター)', ['自家用車', 
         done='自家用車の分が入りました(往復距離×単価で計算されます)。')
 
 TRAIN = [click(ADD, wait=800), click(NO_RECEIPT, wait=800), fill(DATE, '2026-12-03'), fill(AMOUNT, '360'), select(METHOD, '電車'),
-         fill(DEST, '仙台駅→長町駅'), click(ADD_CLOSE, wait=1800)]
+         fill(DEST, 'A社'), click(ADD_CLOSE, wait=1800)]
 chapter('kb-submit', '小払いを申請する', ['申請', '提出', '送る', '承認'],
         prelude=TO_READY + TRAIN, settle=4500,
         pages=[dict(say='明細を確かめて、下の「申請する」を押しましょう。', targets=[click(SUBMIT_BAR, label='申請する', wait=800)]),
@@ -138,8 +138,8 @@ chapter('kb-vehicle', '車両費(ガソリン代など)を入力する', ['車�
         pages=[dict(say='上の種類から「車両費」を押しましょう。', targets=[click(tab('車両費'), label='車両費', wait=600)]),
                dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書を撮る」を押しましょう。', note=PHOTO_NOTE, targets=[upload(TAKE_PHOTO, label='領収書を撮る', wait=3000)]),
-               dict(say='用途で「ガソリン」を選び、訪問先に「本社→C社」と入力しましょう。',
-                    targets=[select(USE, 'ガソリン', label='用途'), fill(DEST, '本社→C社', label='訪問先')]),
+               dict(say='用途で「ガソリン」を選び、訪問先に「C社」と入力しましょう。',
+                    targets=[select(USE, 'ガソリン', label='用途'), fill(DEST, 'C社', label='訪問先')]),
                dict(say='「追加して閉じる」を押しましょう。', targets=[click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='車両費が入りました。')
 
@@ -181,13 +181,13 @@ chapter('kb-continue', '続けて何件も入力する', ['続けて追加', '�
         prelude=TO_READY,
         pages=[dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付「2026-12-03」、金額「360」、交通手段「電車」、訪問先「仙台駅→長町駅」を入力して、「続けて追加」を押しましょう。',
+               dict(say='日付「2026-12-03」、金額「360」、交通手段「電車」、訪問先「A社」を入力して、「続けて追加」を押しましょう。',
                     targets=[fill(DATE, '2026-12-03', label='日付'), fill(AMOUNT, '360', label='金額'), select(METHOD, '電車', label='交通手段'),
-                             fill(DEST, '仙台駅→長町駅', label='訪問先'), click(CONTINUE, label='続けて追加', wait=1200)]),
+                             fill(DEST, 'A社', label='訪問先'), click(CONTINUE, label='続けて追加', wait=1200)]),
                dict(say='1件入って、シートは開いたままです。「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='帰りの分です。日付「2026-12-03」、金額「360」、交通手段「電車」、訪問先「長町駅→仙台駅」を入力して、「追加して閉じる」を押しましょう。',
+               dict(say='帰りの分です。日付「2026-12-03」、金額「360」、交通手段「電車」、訪問先「B社」を入力して、「追加して閉じる」を押しましょう。',
                     targets=[fill(DATE, '2026-12-03', label='日付'), fill(AMOUNT, '360', label='金額'), select(METHOD, '電車', label='交通手段'),
-                             fill(DEST, '長町駅→仙台駅', label='訪問先'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
+                             fill(DEST, 'B社', label='訪問先'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='2件続けて入力できました。')
 
 chapter('kb-dayadd', '同じ日の明細を続けて入れる', ['この日に続けて追加', '同じ日', '続けて', '追加'],
@@ -195,8 +195,8 @@ chapter('kb-dayadd', '同じ日の明細を続けて入れる', ['この日に�
         pages=[dict(say='12月3日の明細の下にある「＋ この日に続けて追加」を押しましょう。',
                     targets=[click(vis('button.gnu-add', 0), label='＋ この日に続けて追加', wait=800)]),
                dict(say='「領収書なしで入力」を押しましょう。', targets=[click(NO_RECEIPT, label='領収書なしで入力', wait=800)]),
-               dict(say='日付は入っています。金額「360」、交通手段「電車」、訪問先「長町駅→仙台駅」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[fill(AMOUNT, '360', label='金額'), select(METHOD, '電車', label='交通手段'), fill(DEST, '長町駅→仙台駅', label='訪問先'),
+               dict(say='日付は入っています。金額「360」、交通手段「電車」、訪問先「B社」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[fill(AMOUNT, '360', label='金額'), select(METHOD, '電車', label='交通手段'), fill(DEST, 'B社', label='訪問先'),
                              click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='同じ日の明細が増えました。')
 
@@ -211,8 +211,8 @@ chapter('kb-file', '保存してある写真・PDFの領収書を使う', ['写�
         pages=[dict(say='「＋ 明細を追加」を押しましょう。', targets=[click(ADD, label='＋ 明細を追加', wait=800)]),
                dict(say='スマホに入っている写真やPDFの領収書を使うときは「📁 写真・PDFから選ぶ」を押します。押しましょう。',
                     note='体験では、写真を選んだことにして進みます。', targets=[upload_file(FILE_PICK, label='写真・PDFから選ぶ', wait=3000)]),
-               dict(say='交通手段「タクシー」、訪問先「本社→B社」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[select(METHOD, 'タクシー', label='交通手段'), fill(DEST, '本社→B社', label='訪問先'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
+               dict(say='交通手段「タクシー」、訪問先「B社」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[select(METHOD, 'タクシー', label='交通手段'), fill(DEST, 'B社', label='訪問先'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='写真から選んだ領収書で明細が入りました。')
 
 RN_AMOUNT = js("() => [...document.querySelectorAll('label')].find(l => l.textContent.trim() === '金額(円)')?.parentElement.querySelector('input')")
@@ -224,8 +224,8 @@ chapter('kb-ocrfix', '読み取った内容を直す', ['読み取り', 'OCR', '
                     targets=[click(sel('.gnu-sheet button:has-text("読み取り内容を直す")'), label='読み取り内容を直す', wait=800)]),
                dict(say='金額(円)を「1850」に直して、「確定して保存」を押しましょう。', note='直さずに閉じるときは「キャンセル」を押します。',
                     targets=[fill(RN_AMOUNT, '1850', label='金額(円)'), click(btn_has('確定して保存'), label='確定して保存', wait=1800)]),
-               dict(say='下の金額の欄も「1850」に直し、交通手段「タクシー」、訪問先「本社→B社」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[fill(AMOUNT, '1850', label='金額'), select(METHOD, 'タクシー', label='交通手段'), fill(DEST, '本社→B社', label='訪問先'),
+               dict(say='下の金額の欄も「1850」に直し、交通手段「タクシー」、訪問先「B社」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[fill(AMOUNT, '1850', label='金額'), select(METHOD, 'タクシー', label='交通手段'), fill(DEST, 'B社', label='訪問先'),
                              click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='読み取った内容を直して、明細を入れました。')
 
@@ -247,8 +247,8 @@ chapter('kb-attach', '領収書なしで入れたあとで領収書を付ける'
                dict(say='入力の途中で、領収書があったことに気づきました。「📷 領収書を付ける」を押しましょう。',
                     targets=[click(sel('.gnu-sheet button:has-text("領収書を付ける")'), label='領収書を付ける', wait=800)]),
                dict(say='「領収書を撮る」を押しましょう。', note=PHOTO_NOTE, targets=[upload(TAKE_PHOTO, label='領収書を撮る', wait=3000)]),
-               dict(say='交通手段「タクシー」、訪問先「本社→B社」を入力して、「追加して閉じる」を押しましょう。',
-                    targets=[select(METHOD, 'タクシー', label='交通手段'), fill(DEST, '本社→B社', label='訪問先'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
+               dict(say='交通手段「タクシー」、訪問先「B社」を入力して、「追加して閉じる」を押しましょう。',
+                    targets=[select(METHOD, 'タクシー', label='交通手段'), fill(DEST, 'B社', label='訪問先'), click(ADD_CLOSE, label='追加して閉じる', wait=1800)])],
         done='領収書つきの明細が入りました。')
 
 chapter('kb-edit-cancel', '明細の編集をやめる', ['編集', 'キャンセル', 'やめる', '直さない'],

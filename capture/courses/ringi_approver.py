@@ -98,16 +98,16 @@ def build(course_id, title, uid, no, kind, intro_item, check_say, extra_note=Non
                 done='直した内容で承認しました。')
         if kind == 'kobarai':
             ADD_FIELDS = [fill(vis('input[type=date]', 0), '2026-12-03', label='日付'), select(vis('select:has(option:text-is("タクシー"))', 0), '電車', label='交通手段'),
-                          fill(vis('input[placeholder="○○→○○"]', 0), '長町駅→仙台駅', label='訪問先'), fill(vis('input[placeholder="¥"]', 0), '360', label='金額'),
+                          fill(vis('input[placeholder="例: ○○建設 仙台支店"]', 0), 'B社', label='訪問先'), fill(vis('input[placeholder="¥"]', 0), '360', label='金額'),
                           select(vis('select:has(option:text-is("なし"))', 0), 'なし', label='領収書')]
-            ADD_SAY = '帰りの電車代が抜けていました。下の入力欄に、日付「2026-12-03」、交通手段「電車」、訪問先「長町駅→仙台駅」、金額「360」、領収書「なし」を入れましょう。'
+            ADD_SAY = '帰りの電車代が抜けていました。下の入力欄に、日付「2026-12-03」、交通手段「電車」、訪問先「B社」、金額「360」、領収書「なし」を入れましょう。'
             DEL = vis('td button:text-is("✕")', 0)
             BACK = btn_has('← 戻る')
         else:
             ADD_FIELDS = [fill(vis('input[type=date]', 0), '2026-12-07', label='日付'), select(vis('select:has(option:text-is("定期券"))', 0), 'バス', label='交通手段'),
-                          fill(vis('input[placeholder="¥"]', 0), '230', label='金額'), fill(vis('input[placeholder="出発地"]', 0), '長町駅', label='出発地'),
+                          fill(vis('input[placeholder="¥"]', 0), '230', label='金額'), fill(vis('input[placeholder="出発地"]', 0), '長町', label='出発地'),
                           fill(vis('input[placeholder="到着地"]', 0), '自宅', label='到着地'), select(vis('select:has(option:text-is("なし"))', 0), 'なし', label='領収書')]
-            ADD_SAY = '帰りのバス代が抜けていました。下の入力欄に、日付「2026-12-07」、交通手段「バス」、金額「230」、出発地「長町駅」、到着地「自宅」、領収書「なし」を入れましょう。'
+            ADD_SAY = '帰りのバス代が抜けていました。下の入力欄に、日付「2026-12-07」、交通手段「バス」、金額「230」、出発地「長町」、到着地「自宅」、領収書「なし」を入れましょう。'
             DEL = vis('td button:text-is("削除")', 0)
             BACK = btn_has('一覧に戻る')
         chapter(f'{course_id}-reedit-add', '承認者が明細を足す', ['再編集', '追加', '足す', '抜け', '承認者が直す'],
